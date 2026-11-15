@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/palm_bark_01_big.jpg" id="1_rdo4j"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/palm_bark_01_big_normal.jpg" id="2_nkldd"]
+
+[resource]
+resource_name = "palm_bark"
+albedo_texture = ExtResource("1_rdo4j")
+roughness = 0.85
+normal_enabled = true
+normal_texture = ExtResource("2_nkldd")

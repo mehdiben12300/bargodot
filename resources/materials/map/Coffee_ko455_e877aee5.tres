@@ -1,0 +1,6 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Coffee ko455"
+albedo_color = Color(0.16, 0.08, 0.04, 1)
+roughness = 0.25

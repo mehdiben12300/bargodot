@@ -1,0 +1,12 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/c3b2fdf4355b.jpg" id="1_20eqs"]
+
+[resource]
+resource_name = "03 - Default"
+albedo_color = Color(0.9, 0.84, 0.76, 1)
+albedo_texture = ExtResource("1_20eqs")
+roughness = 0.85
+uv1_scale = Vector3(0.2, 0.2, 0.2)
+uv1_triplanar = true
+uv1_world_triplanar = true

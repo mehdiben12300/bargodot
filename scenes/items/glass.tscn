@@ -1,0 +1,44 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_item"]
+[ext_resource type="Material" path="res://resources/materials/items/glass.tres" id="2_glass"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_glass"]
+height = 0.13
+radius = 0.045
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_wall"]
+material = ExtResource("2_glass")
+top_radius = 0.036
+bottom_radius = 0.03
+height = 0.115
+radial_segments = 32
+rings = 1
+cap_top = false
+cap_bottom = false
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_base"]
+material = ExtResource("2_glass")
+top_radius = 0.03
+bottom_radius = 0.031
+height = 0.012
+radial_segments = 32
+rings = 1
+
+[node name="Glass" type="Area3D"]
+script = ExtResource("1_item")
+item_name = "Glass"
+hold_rotation_degrees = Vector3(0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.065, 0)
+shape = SubResource("CylinderShape3D_glass")
+
+[node name="Wall" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0695, 0)
+cast_shadow = 0
+mesh = SubResource("CylinderMesh_wall")
+
+[node name="Base" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+mesh = SubResource("CylinderMesh_base")

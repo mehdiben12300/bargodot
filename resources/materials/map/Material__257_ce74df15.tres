@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/fyb_osn_def_sv.jpg" id="1_twnt6"]
+
+[resource]
+resource_name = "Material #257"
+albedo_color = Color(0.93, 0.87, 0.78, 1)
+albedo_texture = ExtResource("1_twnt6")
+roughness = 0.9

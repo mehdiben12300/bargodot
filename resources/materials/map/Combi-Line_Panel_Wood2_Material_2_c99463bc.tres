@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/combi-line_ceiling_kit_wood2.jpg" id="1_j37ie"]
+
+[resource]
+resource_name = "Combi-Line_Panel_Wood2_Material_2"
+albedo_texture = ExtResource("1_j37ie")
+roughness = 0.65

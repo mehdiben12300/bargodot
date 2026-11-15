@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[resource]
+resource_name = "Glass Object Solid Simple"
+transparency = 1
+albedo_color = Color(0.92, 0.95, 0.97, 0.18)
+metallic_specular = 0.7
+roughness = 0.04

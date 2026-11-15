@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://resources/shaders/foliage.gdshader" id="1_nfc58"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leveaes_2.png" id="2_ol38e"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leveaes_2_Normal.png" id="3_nw1uk"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leveaes_2_Opacity.png" id="4_b6fqd"]
+
+[resource]
+resource_name = "Material #2147467360"
+render_priority = 0
+shader = ExtResource("1_nfc58")
+shader_parameter/albedo_color = Color(0.5, 0.62, 0.32, 1)
+shader_parameter/albedo_texture = ExtResource("2_ol38e")
+shader_parameter/opacity_texture = ExtResource("4_b6fqd")
+shader_parameter/normal_texture = ExtResource("3_nw1uk")
+shader_parameter/use_normal = true
+shader_parameter/roughness = null
+shader_parameter/alpha_cutoff = null

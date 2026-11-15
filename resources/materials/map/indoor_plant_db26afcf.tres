@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://resources/shaders/foliage.gdshader" id="1_c6mei"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leavese_001.png" id="2_dt1gw"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leavese_001_Normal.png" id="3_cpx7d"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leavese_001_Opacity.png" id="4_rjwpr"]
+
+[resource]
+resource_name = "indoor plant"
+render_priority = 0
+shader = ExtResource("1_c6mei")
+shader_parameter/albedo_color = Color(0.5, 0.62, 0.32, 1)
+shader_parameter/albedo_texture = ExtResource("2_dt1gw")
+shader_parameter/opacity_texture = ExtResource("4_rjwpr")
+shader_parameter/normal_texture = ExtResource("3_cpx7d")
+shader_parameter/use_normal = true
+shader_parameter/roughness = null
+shader_parameter/alpha_cutoff = null

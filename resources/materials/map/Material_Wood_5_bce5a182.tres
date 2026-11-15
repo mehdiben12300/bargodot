@@ -1,0 +1,14 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/Wood FGQ2.jpg" id="1_rjw8h"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/Walnut_23.jpg" id="2_qjm6d"]
+
+[resource]
+resource_name = "Material Wood 5"
+albedo_texture = ExtResource("1_rjw8h")
+roughness = 0.55
+normal_enabled = true
+normal_texture = ExtResource("2_qjm6d")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_world_triplanar = true

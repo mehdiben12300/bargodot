@@ -1,0 +1,11 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/Wood FGQ2.jpg" id="1_4w35g"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/Walnut_23.jpg" id="2_2ikhv"]
+
+[resource]
+resource_name = "Material #8447"
+albedo_texture = ExtResource("1_4w35g")
+roughness = 0.55
+normal_enabled = true
+normal_texture = ExtResource("2_2ikhv")

@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://resources/shaders/foliage.gdshader" id="1_47buy"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/LEAFF.jpg" id="2_c46ka"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/LEAFF_Normal.jpg" id="3_rymjk"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/LEAFF_Opacity.jpg" id="4_ngwsu"]
+
+[resource]
+resource_name = "Material #2147467463"
+render_priority = 0
+shader = ExtResource("1_47buy")
+shader_parameter/albedo_color = Color(0.5, 0.62, 0.32, 1)
+shader_parameter/albedo_texture = ExtResource("2_c46ka")
+shader_parameter/opacity_texture = ExtResource("4_ngwsu")
+shader_parameter/normal_texture = ExtResource("3_rymjk")
+shader_parameter/use_normal = true
+shader_parameter/roughness = null
+shader_parameter/alpha_cutoff = null

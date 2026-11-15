@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/Stem_3 01.jpg" id="1_qvjte"]
+
+[resource]
+resource_name = "Material #2147467369"
+albedo_color = Color(0.35, 0.4, 0.2, 1)
+albedo_texture = ExtResource("1_qvjte")
+roughness = 0.8

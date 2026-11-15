@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/white marble D 0.jpg" id="1_waduh"]
+
+[resource]
+resource_name = "Material #2230001"
+albedo_texture = ExtResource("1_waduh")
+roughness = 0.18

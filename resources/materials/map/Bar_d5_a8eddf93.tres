@@ -1,0 +1,10 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/Brass2.png" id="1_alemi"]
+
+[resource]
+resource_name = "Bar d5"
+albedo_color = Color(1, 0.86, 0.6, 1)
+albedo_texture = ExtResource("1_alemi")
+metallic = 1.0
+roughness = 0.3

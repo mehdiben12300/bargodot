@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leaf-diif.jpg" id="1_62mdc"]
+[ext_resource type="Texture2D" path="res://assets/map/Textures/Maps/leaf-n b.jpg" id="2_4re4w"]
+
+[resource]
+resource_name = "leaf"
+cull_mode = 2
+albedo_color = Color(0.8, 0.9, 0.7, 1)
+albedo_texture = ExtResource("1_62mdc")
+roughness = 0.6
+normal_enabled = true
+normal_texture = ExtResource("2_4re4w")

@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1_player"]
+[ext_resource type="Script" path="res://scripts/interaction/interactor.gd" id="2_interactor"]
+[ext_resource type="PackedScene" path="res://ui/hud.tscn" id="3_hud"]
+[ext_resource type="Script" path="res://scripts/player/hands.gd" id="4_hands"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.25
+height = 1.75
+
+[node name="Player" type="CharacterBody3D"]
+floor_snap_length = 0.3
+script = ExtResource("1_player")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.875, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Head" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.62, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head"]
+current = true
+fov = 70.0
+near = 0.03
+
+[node name="Interactor" type="RayCast3D" parent="Head/Camera3D" node_paths=PackedStringArray("player")]
+target_position = Vector3(0, 0, -2.5)
+collide_with_areas = true
+collision_mask = 3
+script = ExtResource("2_interactor")
+player = NodePath("../../..")
+
+[node name="Hands" type="Node3D" parent="Head/Camera3D"]
+script = ExtResource("4_hands")
+
+[node name="Right" type="Marker3D" parent="Head/Camera3D/Hands"]
+transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 0.2, -0.26, -0.42)
+
+[node name="Left" type="Marker3D" parent="Head/Camera3D/Hands"]
+transform = Transform3D(0.9659258, 0, -0.25881904, 0, 1, 0, 0.25881904, 0, 0.9659258, -0.2, -0.26, -0.42)
+
+[node name="HUD" parent="." node_paths=PackedStringArray("interactor", "hands") instance=ExtResource("3_hud")]
+interactor = NodePath("../Head/Camera3D/Interactor")
+hands = NodePath("../Head/Camera3D/Hands")
