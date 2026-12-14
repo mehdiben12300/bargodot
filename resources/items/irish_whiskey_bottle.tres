@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/irish_whiskey_bottle.png" id="1_w56y3"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_8lf4n"]
+
+[resource]
+script = ExtResource("2_8lf4n")
+name = "Irish whiskey"
+icon = ExtResource("1_w56y3")
+description = "70 cl bottle. Stock item: the register counts it and pours from it."
+max_stack = 4
+scene_path = "res://scenes/items/bottles/irish_whiskey_bottle.tscn"
+stock_id = &"irish_whiskey"

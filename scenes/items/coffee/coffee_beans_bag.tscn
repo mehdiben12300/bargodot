@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_bga2a"]
+[ext_resource type="Resource" path="res://resources/items/coffee_beans_bag.tres" id="2_cfoc5"]
+[ext_resource type="ArrayMesh" path="res://assets/models/coffee/items/coffee_beans_bag.res" id="3_1v1lo"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_nwnd3"]
+height = 0.22
+radius = 0.0615965
+
+[node name="CoffeeBeansBag" type="Area3D" unique_id=1566622433]
+script = ExtResource("1_bga2a")
+item_name = "Coffee beans (1 kg)"
+data = ExtResource("2_cfoc5")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1808690531]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11, 0)
+shape = SubResource("CylinderShape3D_nwnd3")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1213753116]
+mesh = ExtResource("3_1v1lo")

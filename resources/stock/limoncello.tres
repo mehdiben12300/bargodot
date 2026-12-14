@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/limoncello_bottle.tres" id="1_etf5m"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_cs34v"]
+
+[resource]
+script = ExtResource("2_cs34v")
+id = &"limoncello"
+display_name = "Limoncello cream"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 14.0
+item = ExtResource("1_etf5m")
+liquid_color = Color(0.98, 0.92, 0.6, 0.95)

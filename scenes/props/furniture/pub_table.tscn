@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/furniture/items/pub_table.res" id="1_l5e7l"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_vjfsb"]
+height = 0.74
+radius = 0.4590608
+
+[node name="PubTable" type="StaticBody3D" unique_id=968192309]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1636833138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37, 0)
+shape = SubResource("CylinderShape3D_vjfsb")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1024848736]
+mesh = ExtResource("1_l5e7l")

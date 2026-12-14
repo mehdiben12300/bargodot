@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_v75hh"]
+[ext_resource type="Resource" path="res://resources/items/blue_curacao_bottle.tres" id="2_88hd1"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/blue_curacao_bottle.res" id="3_vrofy"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_njfen"]
+height = 0.23113044
+radius = 0.06715139
+
+[node name="BlueCuracaoBottle" type="Area3D" unique_id=1457164126]
+script = ExtResource("1_v75hh")
+item_name = "Blue curaçao"
+data = ExtResource("2_88hd1")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1107424723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11556522, 0)
+shape = SubResource("CylinderShape3D_njfen")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1175935514]
+mesh = ExtResource("3_vrofy")

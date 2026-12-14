@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_xrqy4"]
+
+[resource]
+script = ExtResource("1_xrqy4")
+display_name = "Espresso martini"
+category = 3
+price = 11.0
+recipe = Dictionary[StringName, int]({
+&"coffee_beans": 1,
+&"coffee_liqueur": 1,
+&"syrup": 1,
+&"vodka": 1
+})
+glasses = PackedStringArray("cocktail_glass")

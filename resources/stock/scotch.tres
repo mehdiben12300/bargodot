@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/scotch_bottle.tres" id="1_txo68"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_aads5"]
+
+[resource]
+script = ExtResource("2_aads5")
+id = &"scotch"
+display_name = "Scotch whisky"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 30.0
+item = ExtResource("1_txo68")
+liquid_color = Color(0.75, 0.42, 0.12, 0.8)

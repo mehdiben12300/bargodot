@@ -14,11 +14,17 @@ func _ready() -> void:
 	gizmo_extents = 0.06
 	if Engine.is_editor_hint() or initial_item == null:
 		return
-	var it := initial_item.instantiate() as HoldableItem
+	spawn(initial_item)
+
+
+## Creates an item from `scene` standing on this spot (start items, deliveries).
+func spawn(scene: PackedScene) -> HoldableItem:
+	var it := scene.instantiate() as HoldableItem
 	if it:
 		add_child(it)
 		it.spot = self
 		item = it
+	return it
 
 
 func is_free() -> bool:

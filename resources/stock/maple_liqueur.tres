@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/maple_liqueur_bottle.tres" id="1_j0nno"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_4c1pk"]
+
+[resource]
+script = ExtResource("2_4c1pk")
+id = &"maple_liqueur"
+display_name = "Maple whisky liqueur"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 24.0
+item = ExtResource("1_j0nno")
+liquid_color = Color(0.7, 0.4, 0.15, 0.85)

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="1_3r6ym"]
+
+[resource]
+script = ExtResource("1_3r6ym")
+id = &"milk"
+display_name = "Milk"
+unit_name = "carton 1 L"
+serving_name = "125 ml"
+servings_per_unit = 8
+unit_cost = 1.2
+start_units = 6
+serving_ml = 125
+liquid_color = Color(0.97, 0.95, 0.9, 0.97)

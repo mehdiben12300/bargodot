@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_4nxj0"]
+[ext_resource type="Resource" path="res://resources/items/highball_glass_01.tres" id="2_xsyjb"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/highball_glass_01.res" id="3_ymfjs"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6xsim"]
+height = 0.12106454
+radius = 0.03407359
+
+[node name="HighballGlass01" type="Area3D" unique_id=511349889]
+script = ExtResource("1_4nxj0")
+item_name = "Highball glass"
+data = ExtResource("2_xsyjb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=519592350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06053227, 0)
+shape = SubResource("CylinderShape3D_6xsim")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=891271587]
+mesh = ExtResource("3_ymfjs")

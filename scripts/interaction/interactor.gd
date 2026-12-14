@@ -69,9 +69,47 @@ func _find_target() -> Interactable:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact") and is_instance_valid(current) \
-			and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		current.interact(player)
+			and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED and not _player_busy():
+		var secs: float = current.hold_seconds(player) if current.has_method("hold_seconds") else 0.0
+		if secs > 0.0 and current.can_interact(player):
+			# A chore: keep E held (wiping, mopping) until the bar fills.
+			_hold_target = current
+			_hold_time = 0.0
+			_hold_len = secs
+			(player as Player).hands.show_cloth(true)
+		else:
+			current.interact(player)
 		get_viewport().set_input_as_handled()
+
+
+var _hold_target: Interactable
+var _hold_time := 0.0
+var _hold_len := 1.0
+
+
+## 0..1 while a hold-E chore is in progress (the HUD draws it), -1 otherwise.
+func hold_progress() -> float:
+	return _hold_time / _hold_len if _hold_target else -1.0
+
+
+func _process(delta: float) -> void:
+	if _hold_target == null:
+		return
+	if not Input.is_action_pressed("interact") or current != _hold_target or not is_instance_valid(_hold_target):
+		_end_hold()
+		return
+	_hold_time += delta
+	if _hold_time >= _hold_len:
+		var t := _hold_target
+		_end_hold()
+		t.interact(player)
+
+
+func _end_hold() -> void:
+	_hold_target = null
+	_hold_time = 0.0
+	if player is Player:
+		(player as Player).hands.show_cloth(false)
 
 
 ## Prompt for the current target, e.g. "E - Make espresso". Empty if none.
@@ -94,3 +132,8 @@ static func action_key_label(action: StringName) -> String:
 		if ev is InputEventMouseButton:
 			return "Mouse %d" % (ev as InputEventMouseButton).button_index
 	return "?"
+
+
+## Mid-action (tamping, writing an order...): E waits until it's done.
+func _player_busy() -> bool:
+	return player is Player and ((player as Player).frozen or (player as Player).hands.busy)

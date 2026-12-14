@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/herbal_bitter_bottle.tres" id="1_s0yww"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_clcve"]
+
+[resource]
+script = ExtResource("2_clcve")
+id = &"herbal_bitter"
+display_name = "Herbal bitter"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 16.0
+item = ExtResource("1_s0yww")
+liquid_color = Color(0.85, 0.7, 0.35, 0.7)

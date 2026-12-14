@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_7uyll"]
+
+[resource]
+script = ExtResource("1_7uyll")
+display_name = "Double espresso"
+price = 3.5
+recipe = Dictionary[StringName, int]({
+&"coffee_beans": 2
+})
+glasses = PackedStringArray("cup")
+drink_minutes = 0.8

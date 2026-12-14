@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/brandy_glass_08.png" id="1_rok4s"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_emi8w"]
+
+[resource]
+script = ExtResource("2_emi8w")
+name = "Brandy glass"
+icon = ExtResource("1_rok4s")
+scene_path = "res://scenes/items/glassware/brandy_glass_08.tscn"
+container = &"brandy_glass"
+capacity_ml = 300

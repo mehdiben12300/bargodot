@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/tennessee_whiskey_bottle.tres" id="1_46kyr"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_go22y"]
+
+[resource]
+script = ExtResource("2_go22y")
+id = &"tennessee_whiskey"
+display_name = "Tennessee whiskey"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 22.0
+item = ExtResource("1_46kyr")
+liquid_color = Color(0.72, 0.38, 0.1, 0.8)

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/anise_bottle.tres" id="1_tgpoq"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_d1erc"]
+
+[resource]
+script = ExtResource("2_d1erc")
+id = &"anise"
+display_name = "Anise spirit"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 19.0
+item = ExtResource("1_tgpoq")
+liquid_color = Color(0.95, 0.95, 0.85, 0.35)

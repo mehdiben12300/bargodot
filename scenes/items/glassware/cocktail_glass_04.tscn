@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_ntgl6"]
+[ext_resource type="Resource" path="res://resources/items/cocktail_glass_04.tres" id="2_rm0hi"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/cocktail_glass_04.res" id="3_7ep13"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_8hy7h"]
+height = 0.12923469
+radius = 0.044029914
+
+[node name="CocktailGlass04" type="Area3D" unique_id=1678588616]
+script = ExtResource("1_ntgl6")
+item_name = "Cocktail glass"
+data = ExtResource("2_rm0hi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1312757915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06461734, 0)
+shape = SubResource("CylinderShape3D_8hy7h")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=202522286]
+mesh = ExtResource("3_7ep13")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/coffee_liqueur_bottle.tres" id="1_l3g6s"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_hoth7"]
+
+[resource]
+script = ExtResource("2_hoth7")
+id = &"coffee_liqueur"
+display_name = "Coffee liqueur"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "2 cl"
+servings_per_unit = 35
+unit_cost = 17.0
+item = ExtResource("1_l3g6s")
+serving_ml = 20
+liquid_color = Color(0.15, 0.07, 0.03, 0.95)

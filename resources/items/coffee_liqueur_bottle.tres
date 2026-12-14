@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/coffee_liqueur_bottle.png" id="1_3utq2"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_vkea0"]
+
+[resource]
+script = ExtResource("2_vkea0")
+name = "Coffee liqueur"
+icon = ExtResource("1_3utq2")
+description = "70 cl bottle. Stock item: the register counts it and pours from it."
+max_stack = 4
+scene_path = "res://scenes/items/bottles/coffee_liqueur_bottle.tscn"
+stock_id = &"coffee_liqueur"

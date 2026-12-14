@@ -1,0 +1,10 @@
+Ambience loops in assets/audio/ambience/ were cut (60 s / 40 s seamless loops, normalised)
+from these freesound.org recordings. The originals are in git-resources/ambience-originals/.
+
+cafe_crowd.wav  <-  "National Library Adelaide - cafe downstairs - crowd 190527"
+                    by sparxx001, https://freesound.org/s/684381/
+street.wav      <-  "Brussels street ambience" by qubodup, https://freesound.org/s/193792/
+
+Check the licence shown on each sound's freesound page before publishing the game.
+CC0 needs nothing; CC-BY needs a credit line (author, title, link, licence) in the game's
+credits; CC-BY-NC forbids selling the game.

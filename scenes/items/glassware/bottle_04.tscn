@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_jo0ic"]
+[ext_resource type="Resource" path="res://resources/items/bottle_04.tres" id="2_mdkvy"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/bottle_04.res" id="3_pcoku"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_emj0s"]
+height = 0.31017786
+radius = 0.05166276
+
+[node name="Bottle04" type="Area3D" unique_id=1851173708]
+script = ExtResource("1_jo0ic")
+item_name = "White wine"
+data = ExtResource("2_mdkvy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1402296196]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15508893, 0)
+shape = SubResource("CylinderShape3D_emj0s")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=636741462]
+mesh = ExtResource("3_pcoku")

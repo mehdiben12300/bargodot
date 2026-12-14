@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/coffee_beans_bag.png" id="1_b8s5x"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_om4og"]
+
+[resource]
+script = ExtResource("2_om4og")
+name = "Coffee beans (1 kg)"
+icon = ExtResource("1_b8s5x")
+description = "1 kg bag of espresso beans, about 55 doses."
+max_stack = 4
+scene_path = "res://scenes/items/coffee/coffee_beans_bag.tscn"
+stock_id = &"coffee_beans"

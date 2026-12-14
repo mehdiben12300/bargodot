@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/vodka_bottle.tres" id="1_3xv53"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_fdtrc"]
+
+[resource]
+script = ExtResource("2_fdtrc")
+id = &"vodka"
+display_name = "Vodka"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+item = ExtResource("1_3xv53")
+liquid_color = Color(0.95, 0.97, 1, 0.2)

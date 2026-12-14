@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/wine_glass_01.png" id="1_xkfaw"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_jyff8"]
+
+[resource]
+script = ExtResource("2_jyff8")
+name = "Wine glass"
+icon = ExtResource("1_xkfaw")
+scene_path = "res://scenes/items/glassware/wine_glass_01.tscn"
+container = &"wine_glass"
+capacity_ml = 350

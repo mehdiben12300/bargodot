@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/coffee_beans_bag.tres" id="1_phjry"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_pa8e4"]
+
+[resource]
+script = ExtResource("2_pa8e4")
+id = &"coffee_beans"
+display_name = "Coffee beans"
+unit_name = "bag 1 kg"
+serving_name = "18 g dose"
+servings_per_unit = 55
+unit_cost = 18.0
+item = ExtResource("1_phjry")
+serving_ml = 30
+liquid_color = Color(0.2, 0.11, 0.05, 0.97)

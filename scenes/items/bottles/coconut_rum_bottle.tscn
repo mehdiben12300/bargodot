@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_h3c21"]
+[ext_resource type="Resource" path="res://resources/items/coconut_rum_bottle.tres" id="2_37t7d"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/coconut_rum_bottle.res" id="3_gbpri"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2fwxn"]
+height = 0.27228
+radius = 0.038969547
+
+[node name="CoconutRumBottle" type="Area3D" unique_id=755078560]
+script = ExtResource("1_h3c21")
+item_name = "Coconut rum"
+data = ExtResource("2_37t7d")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2041096367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.13614, 0)
+shape = SubResource("CylinderShape3D_2fwxn")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=260289510]
+mesh = ExtResource("3_gbpri")

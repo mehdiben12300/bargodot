@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/furniture/items/ladder_chair.res" id="1_t3umb"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0tww1"]
+size = Vector3(0.41033572, 0.92, 0.44891006)
+
+[node name="LadderChair" type="StaticBody3D" unique_id=470479453]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=849685064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+shape = SubResource("BoxShape3D_0tww1")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=594780777]
+mesh = ExtResource("1_t3umb")

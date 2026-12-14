@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/bottle_05.tres" id="1_hsa6f"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_1d3o3"]
+
+[resource]
+script = ExtResource("2_1d3o3")
+id = &"sparkling_wine"
+display_name = "Sparkling wine"
+category = 1
+unit_name = "bottle 75 cl"
+serving_name = "12 cl flute"
+servings_per_unit = 6
+unit_cost = 12.0
+item = ExtResource("1_hsa6f")
+serving_ml = 120
+liquid_color = Color(0.98, 0.9, 0.6, 0.45)

@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_vusv4"]
+[ext_resource type="Resource" path="res://resources/items/anise_bottle.tres" id="2_5ceik"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/anise_bottle.res" id="3_dtcxm"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ooj83"]
+height = 0.28227466
+radius = 0.037893713
+
+[node name="AniseBottle" type="Area3D" unique_id=1824103553]
+script = ExtResource("1_vusv4")
+item_name = "Anise spirit"
+data = ExtResource("2_5ceik")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=24220260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14113733, 0)
+shape = SubResource("CylinderShape3D_ooj83")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2070599288]
+mesh = ExtResource("3_dtcxm")

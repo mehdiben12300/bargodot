@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/herbal_liqueur_bottle.tres" id="1_bmdws"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_7ug3f"]
+
+[resource]
+script = ExtResource("2_7ug3f")
+id = &"herbal_liqueur"
+display_name = "Herbal liqueur"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 17.0
+item = ExtResource("1_bmdws")
+liquid_color = Color(0.25, 0.12, 0.05, 0.95)

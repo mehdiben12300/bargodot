@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_mj778"]
+[ext_resource type="Resource" path="res://resources/items/brandy_glass_01.tres" id="2_1kr04"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/brandy_glass_01.res" id="3_6o5yi"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_8l4o8"]
+height = 0.1865974
+radius = 0.03038289
+
+[node name="BrandyGlass01" type="Area3D" unique_id=106624363]
+script = ExtResource("1_mj778")
+item_name = "Brandy glass"
+data = ExtResource("2_1kr04")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=802572391]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0932987, 0)
+shape = SubResource("CylinderShape3D_8l4o8")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=886517531]
+mesh = ExtResource("3_6o5yi")

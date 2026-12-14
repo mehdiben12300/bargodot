@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_8ub7f"]
+[ext_resource type="Resource" path="res://resources/items/tequila_bottle.tres" id="2_k8lxu"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/tequila_bottle.res" id="3_32yml"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6twit"]
+height = 0.23489168
+radius = 0.049880467
+
+[node name="TequilaBottle" type="Area3D" unique_id=1305128205]
+script = ExtResource("1_8ub7f")
+item_name = "Tequila"
+data = ExtResource("2_k8lxu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=734560184]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11744584, 0)
+shape = SubResource("CylinderShape3D_6twit")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1030274603]
+mesh = ExtResource("3_32yml")

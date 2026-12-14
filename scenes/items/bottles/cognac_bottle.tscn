@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_nsst1"]
+[ext_resource type="Resource" path="res://resources/items/cognac_bottle.tres" id="2_fyrjf"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/cognac_bottle.res" id="3_1vs4p"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_j3fy7"]
+height = 0.2819041
+radius = 0.044523906
+
+[node name="CognacBottle" type="Area3D" unique_id=887505599]
+script = ExtResource("1_nsst1")
+item_name = "Cognac"
+data = ExtResource("2_fyrjf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=147553753]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14095205, 0)
+shape = SubResource("CylinderShape3D_j3fy7")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1400142265]
+mesh = ExtResource("3_1vs4p")

@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/props/cash_register.glb" id="1_5piu5"]
+[ext_resource type="Script" path="res://scripts/props/cash_register.gd" id="2_x47on"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_lwc5h"]
+size = Vector3(0.60590136, 0.49872923, 0.34590667)
+
+[node name="CashRegister" type="Node3D" unique_id=814336583]
+
+[node name="Model" parent="." unique_id=1452743582 instance=ExtResource("1_5piu5")]
+transform = Transform3D(-7.430936e-09, 0, -0.17, 0, 0.17, 0, 0.17, 0, -7.430936e-09, 0.054122686, 0.018865123, -0.0029533356)
+
+[node name="Interact" type="Area3D" parent="." unique_id=1100965942]
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("2_x47on")
+prompt_text = "Use cash register"
+highlight_target = NodePath("../Model")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interact" unique_id=824729607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9802322e-08, 0.24936461, 0)
+shape = SubResource("BoxShape3D_lwc5h")

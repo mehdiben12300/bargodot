@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_lrqaq"]
+[ext_resource type="Resource" path="res://resources/items/irish_whiskey_bottle.tres" id="2_g5qe0"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/irish_whiskey_bottle.res" id="3_ncs2t"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_co5xx"]
+height = 0.2935906
+radius = 0.036139626
+
+[node name="IrishWhiskeyBottle" type="Area3D" unique_id=1853464063]
+script = ExtResource("1_lrqaq")
+item_name = "Irish whiskey"
+data = ExtResource("2_g5qe0")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2147228330]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1467953, 0)
+shape = SubResource("CylinderShape3D_co5xx")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1863594872]
+mesh = ExtResource("3_ncs2t")

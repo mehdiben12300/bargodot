@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/bottle_02.png" id="1_7p6wo"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_6anoj"]
+
+[resource]
+script = ExtResource("2_6anoj")
+name = "Red wine"
+icon = ExtResource("1_7p6wo")
+description = "75 cl bottle. Stock item: the register counts it and pours from it."
+max_stack = 4
+scene_path = "res://scenes/items/glassware/bottle_02.tscn"
+stock_id = &"red_wine"

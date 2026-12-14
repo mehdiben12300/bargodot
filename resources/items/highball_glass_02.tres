@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/highball_glass_02.png" id="1_2y853"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_6xypt"]
+
+[resource]
+script = ExtResource("2_6xypt")
+name = "Highball glass"
+icon = ExtResource("1_2y853")
+scene_path = "res://scenes/items/glassware/highball_glass_02.tscn"
+container = &"highball_glass"
+capacity_ml = 350

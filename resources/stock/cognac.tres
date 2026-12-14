@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/cognac_bottle.tres" id="1_vipl7"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_4nq3f"]
+
+[resource]
+script = ExtResource("2_4nq3f")
+id = &"cognac"
+display_name = "Cognac"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 35.0
+item = ExtResource("1_vipl7")
+liquid_color = Color(0.6, 0.3, 0.08, 0.85)

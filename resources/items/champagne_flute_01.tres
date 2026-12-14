@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/champagne_flute_01.png" id="1_q5srd"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_bek72"]
+
+[resource]
+script = ExtResource("2_bek72")
+name = "Champagne flute"
+icon = ExtResource("1_q5srd")
+scene_path = "res://scenes/items/glassware/champagne_flute_01.tscn"
+container = &"champagne_flute"
+capacity_ml = 200

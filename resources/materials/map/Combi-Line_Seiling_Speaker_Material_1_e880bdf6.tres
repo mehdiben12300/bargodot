@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "Combi-Line_Seiling_Speaker_Material_1"
-albedo_color = Color(0.06, 0.06, 0.065, 1)
-metallic = 0.85
-roughness = 0.4

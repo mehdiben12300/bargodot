@@ -13,7 +13,7 @@ extends SceneTree
 ##
 ##   Godot_v4.7.2-stable_win64_console.exe --headless --path <project> -s res://scripts/tools/build_map_materials.gd
 
-const MAP_PATH := "res://assets/map/FBX/FBX.fbx"
+const MAP_PATH := "res://assets/map/bar_map.glb"
 const TEX := "res://assets/map/Textures/Maps/"
 const OUT := "res://resources/materials/map/"
 const LEVEL_SCRIPT := preload("res://scripts/level/bar_level.gd")

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/irish_whiskey_bottle.tres" id="1_3eolr"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_lss8v"]
+
+[resource]
+script = ExtResource("2_lss8v")
+id = &"irish_whiskey"
+display_name = "Irish whiskey"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 21.0
+item = ExtResource("1_3eolr")
+liquid_color = Color(0.78, 0.48, 0.16, 0.78)

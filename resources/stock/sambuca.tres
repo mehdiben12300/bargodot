@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/sambuca_bottle.tres" id="1_dg5wm"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_fv4fv"]
+
+[resource]
+script = ExtResource("2_fv4fv")
+id = &"sambuca"
+display_name = "Sambuca"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+item = ExtResource("1_dg5wm")
+liquid_color = Color(0.95, 0.97, 1, 0.2)

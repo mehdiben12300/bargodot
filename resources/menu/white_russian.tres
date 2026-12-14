@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_q76p6"]
+
+[resource]
+script = ExtResource("1_q76p6")
+display_name = "White Russian"
+category = 3
+price = 10.0
+recipe = Dictionary[StringName, int]({
+&"coffee_liqueur": 1,
+&"milk": 1,
+&"vodka": 1
+})
+glasses = PackedStringArray("tumbler", "brandy_glass")
+drink_minutes = 1.8

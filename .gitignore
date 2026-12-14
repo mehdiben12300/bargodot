@@ -2,3 +2,10 @@
 .godot/
 /android/
 /assets/map/
+/build/
+
+# Local reference packs, raw archives, and external tooling repos
+/git-resources/
+/new asset/
+/Claude-Code-Game-Studios/
+

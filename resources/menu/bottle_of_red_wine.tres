@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_pqitv"]
+
+[resource]
+script = ExtResource("1_pqitv")
+display_name = "Bottle of red wine"
+category = 1
+price = 29.0
+recipe = Dictionary[StringName, int]({
+&"red_wine": 5
+})
+glasses = PackedStringArray()
+serve_bottle = true
+drink_minutes = 4.0

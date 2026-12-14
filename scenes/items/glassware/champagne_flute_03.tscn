@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_o8ik3"]
+[ext_resource type="Resource" path="res://resources/items/champagne_flute_03.tres" id="2_hryr6"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/champagne_flute_03.res" id="3_mv0q5"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_60jvp"]
+height = 0.13515502
+radius = 0.025585936
+
+[node name="ChampagneFlute03" type="Area3D" unique_id=1240632919]
+script = ExtResource("1_o8ik3")
+item_name = "Champagne flute"
+data = ExtResource("2_hryr6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1286561957]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06757751, 0)
+shape = SubResource("CylinderShape3D_60jvp")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=351961011]
+mesh = ExtResource("3_mv0q5")

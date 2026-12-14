@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/bottle_01.tres" id="1_0eesf"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_xlp3o"]
+
+[resource]
+script = ExtResource("2_xlp3o")
+id = &"syrup"
+display_name = "Sugar syrup"
+category = 3
+unit_name = "bottle 75 cl"
+serving_name = "2 cl"
+servings_per_unit = 37
+unit_cost = 6.0
+item = ExtResource("1_0eesf")
+serving_ml = 20
+liquid_color = Color(1, 1, 1, 0.25)

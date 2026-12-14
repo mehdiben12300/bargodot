@@ -1,0 +1,2 @@
+Kenney sound effects (CC0 1.0, www.kenney.nl), copied from the Cogito project
+(git-resources/Godot-Cogito/addons/cogito/Assets/Audio/Kenney).

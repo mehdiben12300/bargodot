@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_ouml8"]
+[ext_resource type="Resource" path="res://resources/items/orange_liqueur_bottle.tres" id="2_xo03v"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/orange_liqueur_bottle.res" id="3_uwmah"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_m4tkw"]
+height = 0.20106949
+radius = 0.052647132
+
+[node name="OrangeLiqueurBottle" type="Area3D" unique_id=1191927909]
+script = ExtResource("1_ouml8")
+item_name = "Orange liqueur"
+data = ExtResource("2_xo03v")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=905876665]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.100534745, 0)
+shape = SubResource("CylinderShape3D_m4tkw")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1090478271]
+mesh = ExtResource("3_uwmah")

@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_wgogh"]
+[ext_resource type="Resource" path="res://resources/items/wine_glass_01.tres" id="2_pvflq"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/wine_glass_01.res" id="3_cannt"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_jed2j"]
+height = 0.10911516
+radius = 0.028853225
+
+[node name="WineGlass01" type="Area3D" unique_id=1149730426]
+script = ExtResource("1_wgogh")
+item_name = "Wine glass"
+data = ExtResource("2_pvflq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=761081388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05455758, 0)
+shape = SubResource("CylinderShape3D_jed2j")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1797969643]
+mesh = ExtResource("3_cannt")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_d4qk8"]
+
+[resource]
+script = ExtResource("1_d4qk8")
+display_name = "Margarita"
+category = 3
+price = 10.0
+recipe = Dictionary[StringName, int]({
+&"orange_liqueur": 1,
+&"syrup": 1,
+&"tequila": 1
+})
+glasses = PackedStringArray("cocktail_glass")
+drink_minutes = 1.8

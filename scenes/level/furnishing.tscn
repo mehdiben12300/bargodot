@@ -1,0 +1,2123 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/placement/placement_surface.gd" id="1_0lg2y"]
+[ext_resource type="Material" path="res://resources/materials/placement_preview.tres" id="2_hf10k"]
+[ext_resource type="Script" path="res://scripts/placement/placement_spot.gd" id="3_dq2q5"]
+[ext_resource type="PackedScene" path="res://scenes/items/coffee/coffee_cup.tscn" id="4_01iuj"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/coffee_liqueur_bottle.tscn" id="5_whb54"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/bottle_01.tscn" id="6_0rmdn"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/vodka_bottle.tscn" id="7_vqe6c"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/scotch_bottle.tscn" id="8_aoid4"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/herbal_bitter_bottle.tscn" id="9_vbg0a"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/coconut_rum_bottle.tscn" id="10_f2r7v"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/maple_liqueur_bottle.tscn" id="11_3bkub"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/sambuca_bottle.tscn" id="12_dxru8"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/tequila_bottle.tscn" id="13_fmqiw"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/blue_curacao_bottle.tscn" id="14_3m6hf"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/irish_cream_bottle.tscn" id="15_2na5f"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/herbal_liqueur_bottle.tscn" id="16_gbcms"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/orange_liqueur_bottle.tscn" id="17_midsd"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/anise_bottle.tscn" id="18_0v3rq"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/bottle_02.tscn" id="19_cwvly"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/amaro_bottle.tscn" id="20_h52x3"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/irish_whiskey_bottle.tscn" id="21_xsngy"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/bottle_05.tscn" id="22_3s3ga"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/bottle_03.tscn" id="23_8lkb5"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/bottle_04.tscn" id="24_kwub2"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/limoncello_bottle.tscn" id="25_uxiyp"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/rum_bottle.tscn" id="26_mhedn"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/gin_bottle.tscn" id="27_d6dvp"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/tennessee_whiskey_bottle.tscn" id="28_8yrps"]
+[ext_resource type="PackedScene" path="res://scenes/items/bottles/cognac_bottle.tscn" id="29_vyt7y"]
+[ext_resource type="PackedScene" path="res://scenes/items/coffee/coffee_beans_bag.tscn" id="30_y40ud"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_01.tscn" id="31_b3uhl"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_02.tscn" id="32_1lgq5"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_03.tscn" id="33_smhhg"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_04.tscn" id="34_b8m7n"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_05.tscn" id="35_ggve4"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_06.tscn" id="36_d6mki"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_07.tscn" id="37_dvblu"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_08.tscn" id="38_fwl25"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_09.tscn" id="39_dr4im"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/brandy_glass_10.tscn" id="40_x178m"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/champagne_flute_01.tscn" id="41_m2ks1"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/champagne_flute_02.tscn" id="42_ronrc"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/champagne_flute_03.tscn" id="43_2mom2"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/cocktail_glass_01.tscn" id="44_qyu6y"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/cocktail_glass_02.tscn" id="45_01kkd"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/cocktail_glass_03.tscn" id="46_lxro1"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/cocktail_glass_04.tscn" id="47_s8x16"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/cocktail_glass_05.tscn" id="48_40smk"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/highball_glass_01.tscn" id="49_2io0r"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/highball_glass_02.tscn" id="50_01pkh"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/shot_glass_01.tscn" id="51_nd0cl"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/tumbler_01.tscn" id="52_5mlkp"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/tumbler_02.tscn" id="53_hi6xw"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/tumbler_03.tscn" id="54_juu7d"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_01.tscn" id="55_ixfsf"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_02.tscn" id="56_114ky"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_03.tscn" id="57_tirnt"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_04.tscn" id="58_twsun"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_05.tscn" id="59_yladr"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_06.tscn" id="60_yak4r"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_07.tscn" id="61_kywcd"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_08.tscn" id="62_7x7ds"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_09.tscn" id="63_bieg0"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_10.tscn" id="64_7l4ou"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_11.tscn" id="65_ugm0t"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_12.tscn" id="66_psklr"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_13.tscn" id="67_quwmq"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_14.tscn" id="68_xx35o"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_15.tscn" id="69_p54wm"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/wine_glass_16.tscn" id="70_ev4ki"]
+[ext_resource type="Script" path="res://scripts/service/guest_table.gd" id="71_gelhh"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/carafe_05.tscn" id="72_m0da5"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/carafe_04.tscn" id="73_fy7d3"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/carafe_03.tscn" id="74_3smcv"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/carafe_02.tscn" id="75_ly8ie"]
+[ext_resource type="PackedScene" path="res://scenes/items/glassware/carafe_01.tscn" id="76_4pffv"]
+[ext_resource type="PackedScene" path="res://assets/models/coffee/sanremo_opera_coffee_machine.glb" id="77_vbn2h"]
+[ext_resource type="PackedScene" path="res://assets/models/coffee/mahlkonig_ek43_coffee_grinder.glb" id="78_8y0ii"]
+[ext_resource type="Script" path="res://scripts/stations/grinder.gd" id="79_4wmkf"]
+[ext_resource type="Script" path="res://scripts/stations/espresso_machine.gd" id="80_p6uqh"]
+[ext_resource type="Script" path="res://scripts/stations/fridge.gd" id="81_tumn7"]
+[ext_resource type="Script" path="res://scripts/stations/glass_washer.gd" id="82_mqw40"]
+[ext_resource type="Script" path="res://scripts/stations/bottle_bin.gd" id="83_ax4or"]
+[ext_resource type="PackedScene" path="res://scenes/props/cash_register.tscn" id="84_ukw8u"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/pedestal_table.tscn" id="85_m41xi"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/ladder_chair.tscn" id="86_5xqtb"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/pub_table.tscn" id="87_pi6y3"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/dining_chair_03.tscn" id="88_3hw4a"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/dining_chair_07.tscn" id="89_25xfr"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/bistro_table.tscn" id="90_ggmlv"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/dining_chair_04.tscn" id="91_ls1hj"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/dining_chair_05.tscn" id="92_3fmln"]
+[ext_resource type="PackedScene" path="res://scenes/props/furniture/dining_chair_21.tscn" id="93_jpenv"]
+[ext_resource type="PackedScene" path="res://assets/models/furniture/bar_table.glb" id="94_1wtti"]
+
+[sub_resource type="TorusMesh" id="TorusMesh_6ce5m"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ly47k"]
+size = Vector3(0.90422964, 0.05, 0.32)
+
+[sub_resource type="TorusMesh" id="TorusMesh_1r8k6"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_cp3in"]
+size = Vector3(0.66, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_q40k7"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_c2h7k"]
+size = Vector3(0.36, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_je33t"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_w5t1b"]
+size = Vector3(0.66, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_hp66m"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vytkv"]
+size = Vector3(0.4, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_fjejq"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nu5e8"]
+size = Vector3(0.53, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_g5gwv"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_kdu0p"]
+size = Vector3(0.75, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_ie7pf"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hqmfi"]
+size = Vector3(0.35, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_kq6ex"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qn17k"]
+size = Vector3(0.66, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_a2t5m"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_a7m04"]
+size = Vector3(0.51, 0.05, 0.2)
+
+[sub_resource type="TorusMesh" id="TorusMesh_uypyp"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_rfdc5"]
+size = Vector3(0.4, 0.05, 0.3)
+
+[sub_resource type="TorusMesh" id="TorusMesh_c5q61"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1wa5l"]
+size = Vector3(1.76, 0.05, 0.4)
+
+[sub_resource type="TorusMesh" id="TorusMesh_7rppy"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_sf6f5"]
+size = Vector3(4.8, 0.05, 0.47)
+
+[sub_resource type="TorusMesh" id="TorusMesh_bdp0s"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i6k8a"]
+size = Vector3(0.45, 0.05, 1.4)
+
+[sub_resource type="TorusMesh" id="TorusMesh_jeqbv"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_6vv0n"]
+size = Vector3(0.73098767, 0.05, 0.73098767)
+
+[sub_resource type="TorusMesh" id="TorusMesh_65tsl"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_u56ib"]
+size = Vector3(0.730988, 0.05, 0.730988)
+
+[sub_resource type="TorusMesh" id="TorusMesh_unsd7"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_vkgsp"]
+size = Vector3(0.6426851, 0.05, 0.6426851)
+
+[sub_resource type="TorusMesh" id="TorusMesh_7ek7j"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8exra"]
+size = Vector3(0.64268494, 0.05, 0.64268494)
+
+[sub_resource type="TorusMesh" id="TorusMesh_7eb7r"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8byiq"]
+size = Vector3(0.46248856, 0.05, 0.46248856)
+
+[sub_resource type="TorusMesh" id="TorusMesh_7h0yb"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_iqaoy"]
+size = Vector3(0.46248847, 0.05, 0.46248847)
+
+[sub_resource type="TorusMesh" id="TorusMesh_24cbp"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_odbom"]
+size = Vector3(0.46248856, 0.05, 0.46248856)
+
+[sub_resource type="TorusMesh" id="TorusMesh_7ca7l"]
+inner_radius = 0.045
+outer_radius = 0.055
+rings = 24
+ring_segments = 6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_64t3v"]
+size = Vector3(3, 0.05, 0.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_afpla"]
+size = Vector3(0.22970751, 0.76555014, 0.4189976)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2ue5w"]
+size = Vector3(1.1442297, 0.56315994, 0.82625073)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jhj4l"]
+size = Vector3(0.6, 0.72, 0.089999996)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vsh4t"]
+albedo_color = Color(0.06, 0.08, 0.1, 1)
+metallic = 0.4
+roughness = 0.08
+
+[sub_resource type="BoxMesh" id="BoxMesh_pmp3o"]
+material = SubResource("StandardMaterial3D_vsh4t")
+size = Vector3(0.6, 0.72, 0.03)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kp887"]
+albedo_color = Color(0.72, 0.72, 0.74, 1)
+metallic = 1.0
+roughness = 0.35
+
+[sub_resource type="BoxMesh" id="BoxMesh_45y33"]
+material = SubResource("StandardMaterial3D_kp887")
+size = Vector3(0.36, 0.02, 0.025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4ko6n"]
+size = Vector3(0.6, 0.72, 0.089999996)
+
+[sub_resource type="BoxMesh" id="BoxMesh_sfkfd"]
+material = SubResource("StandardMaterial3D_kp887")
+size = Vector3(0.6, 0.72, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_040rj"]
+material = SubResource("StandardMaterial3D_kp887")
+size = Vector3(0.36, 0.02, 0.025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_qyljn"]
+size = Vector3(0.45, 0.72, 0.089999996)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5ym71"]
+albedo_color = Color(0.12, 0.22, 0.15, 1)
+roughness = 0.7
+
+[sub_resource type="BoxMesh" id="BoxMesh_76fkl"]
+material = SubResource("StandardMaterial3D_5ym71")
+size = Vector3(0.45, 0.72, 0.03)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wnybc"]
+material = SubResource("StandardMaterial3D_kp887")
+size = Vector3(0.27, 0.02, 0.025)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_hpyaw"]
+size = Vector3(3.0000005, 1.1, 1.5052595)
+
+[node name="Furnishing" type="Node3D" unique_id=2026925242]
+
+[node name="Surfaces" type="Node3D" parent="." unique_id=788076472]
+
+[node name="CupWarmer" type="Area3D" parent="Surfaces" unique_id=399559646]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52, 1.30316, 0.8987493)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "cup warmer"
+prompt_text = "Place on cup warmer"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@2" type="MeshInstance3D" parent="Surfaces/CupWarmer" unique_id=71984049]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_6ce5m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/CupWarmer" unique_id=621591521]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_ly47k")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=769339994]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39211482, 0, -0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=1611072273]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24211483, 0, -0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=553677204]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09211483, 0, -0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=13224329]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.057885174, 0, -0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=530857285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20788518, 0, -0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=744728785]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35788518, 0, -0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot7" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=934494798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.39211482, 0, 0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot8" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=126953742]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24211483, 0, 0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("4_01iuj")
+
+[node name="Spot9" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=221172123]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.09211483, 0, 0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot10" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=1396401551]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.057885174, 0, 0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot11" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=465204985]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20788518, 0, 0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot12" type="Marker3D" parent="Surfaces/CupWarmer" unique_id=1631496308]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.35788518, 0, 0.09)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="ShelfA" type="Area3D" parent="Surfaces" unique_id=1133379226]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.78, 1.055, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@3" type="MeshInstance3D" parent="Surfaces/ShelfA" unique_id=1836263489]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_1r8k6")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfA" unique_id=1977325117]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_cp3in")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfA" unique_id=1252634029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("5_whb54")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfA" unique_id=1486420512]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("6_0rmdn")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfA" unique_id=511942031]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("7_vqe6c")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/ShelfA" unique_id=247798750]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("8_aoid4")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/ShelfA" unique_id=1404593987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("9_vbg0a")
+
+[node name="ShelfB" type="Area3D" parent="Surfaces" unique_id=2019469214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.24, 1.055, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@4" type="MeshInstance3D" parent="Surfaces/ShelfB" unique_id=1933275120]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_q40k7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfB" unique_id=1931719529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_c2h7k")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfB" unique_id=277966343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfB" unique_id=912968808]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfB" unique_id=1468166085]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="ShelfC" type="Area3D" parent="Surfaces" unique_id=1914030274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.58, 1.34, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@5" type="MeshInstance3D" parent="Surfaces/ShelfC" unique_id=791015578]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_je33t")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfC" unique_id=1987470106]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_w5t1b")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfC" unique_id=1234420173]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfC" unique_id=1582716411]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfC" unique_id=1873607258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/ShelfC" unique_id=1910587691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/ShelfC" unique_id=1156845827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="ShelfD" type="Area3D" parent="Surfaces" unique_id=1839767247]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 1.435, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@6" type="MeshInstance3D" parent="Surfaces/ShelfD" unique_id=1829579327]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_hp66m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfD" unique_id=787176367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_vytkv")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfD" unique_id=650283133]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("10_f2r7v")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfD" unique_id=149775780]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("11_3bkub")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfD" unique_id=2039767018]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("12_dxru8")
+
+[node name="ShelfE" type="Area3D" parent="Surfaces" unique_id=361580581]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77, 1.44, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@7" type="MeshInstance3D" parent="Surfaces/ShelfE" unique_id=1593829911]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_fjejq")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfE" unique_id=626891307]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_nu5e8")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfE" unique_id=244460889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.205, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfE" unique_id=890493343]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.095, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfE" unique_id=1560016464]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/ShelfE" unique_id=924292489]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.125, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="ShelfF" type="Area3D" parent="Surfaces" unique_id=1519150641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.83, 1.505, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@8" type="MeshInstance3D" parent="Surfaces/ShelfF" unique_id=418881173]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_g5gwv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfF" unique_id=1376839476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_kdu0p")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfF" unique_id=147880579]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.315, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("13_fmqiw")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfF" unique_id=1348868960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.205, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("14_3m6hf")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfF" unique_id=797737177]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.095, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("15_2na5f")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/ShelfF" unique_id=1165923433]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("16_gbcms")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/ShelfF" unique_id=1462225406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.125, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("17_midsd")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/ShelfF" unique_id=772739270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.235, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="ShelfG" type="Area3D" parent="Surfaces" unique_id=575486787]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 1.575, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@9" type="MeshInstance3D" parent="Surfaces/ShelfG" unique_id=30679476]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_ie7pf")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfG" unique_id=1942053799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_hqmfi")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfG" unique_id=2085085404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.115, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("18_0v3rq")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfG" unique_id=67861564]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.005, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("19_cwvly")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfG" unique_id=2044000256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.105, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("20_h52x3")
+
+[node name="ShelfH" type="Area3D" parent="Surfaces" unique_id=1665974963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6, 1.66, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@10" type="MeshInstance3D" parent="Surfaces/ShelfH" unique_id=272498313]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_kq6ex")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfH" unique_id=1027450002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_qn17k")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfH" unique_id=656183147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("21_xsngy")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfH" unique_id=399735169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("22_3s3ga")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfH" unique_id=485596440]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.05, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("23_8lkb5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/ShelfH" unique_id=679919541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.06, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("24_kwub2")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/ShelfH" unique_id=1598829363]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("25_uxiyp")
+
+[node name="ShelfI" type="Area3D" parent="Surfaces" unique_id=1984516219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77, 1.725, 1.07)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "shelf"
+prompt_text = "Place on shelf"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@11" type="MeshInstance3D" parent="Surfaces/ShelfI" unique_id=1338780066]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_a2t5m")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/ShelfI" unique_id=1024697094]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_a7m04")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/ShelfI" unique_id=11163404]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.195, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("26_mhedn")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/ShelfI" unique_id=1293545751]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.085, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("27_d6dvp")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/ShelfI" unique_id=265309175]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.025, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("28_8yrps")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/ShelfI" unique_id=1466153158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.135, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("29_vyt7y")
+
+[node name="CoffeeCorner" type="Area3D" parent="Surfaces" unique_id=775520360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.74, 1)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "back bar"
+prompt_text = "Place on back bar"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@12" type="MeshInstance3D" parent="Surfaces/CoffeeCorner" unique_id=1633387397]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_uypyp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/CoffeeCorner" unique_id=2018751783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_rfdc5")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/CoffeeCorner" unique_id=1095208710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.14, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("30_y40ud")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/CoffeeCorner" unique_id=525883040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("30_y40ud")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/CoffeeCorner" unique_id=1420366804]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("30_y40ud")
+
+[node name="BackBar" type="Area3D" parent="Surfaces" unique_id=826680069]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.04, 0.74, 1.01)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "back bar"
+prompt_text = "Place on back bar"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@13" type="MeshInstance3D" parent="Surfaces/BackBar" unique_id=1520791851]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_c5q61")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/BackBar" unique_id=1577457961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_1wa5l")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/BackBar" unique_id=1481052386]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("31_b3uhl")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/BackBar" unique_id=1717864666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("32_1lgq5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/BackBar" unique_id=1738003003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("33_smhhg")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/BackBar" unique_id=1833346627]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("34_b8m7n")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/BackBar" unique_id=2118909137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("35_ggve4")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/BackBar" unique_id=314072897]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("36_d6mki")
+
+[node name="Spot7" type="Marker3D" parent="Surfaces/BackBar" unique_id=2111356906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("37_dvblu")
+
+[node name="Spot8" type="Marker3D" parent="Surfaces/BackBar" unique_id=1818188459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("38_fwl25")
+
+[node name="Spot9" type="Marker3D" parent="Surfaces/BackBar" unique_id=1301450162]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("39_dr4im")
+
+[node name="Spot10" type="Marker3D" parent="Surfaces/BackBar" unique_id=1425964688]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("40_x178m")
+
+[node name="Spot11" type="Marker3D" parent="Surfaces/BackBar" unique_id=2014334963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("41_m2ks1")
+
+[node name="Spot12" type="Marker3D" parent="Surfaces/BackBar" unique_id=1391252966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("42_ronrc")
+
+[node name="Spot13" type="Marker3D" parent="Surfaces/BackBar" unique_id=1712791734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("43_2mom2")
+
+[node name="Spot14" type="Marker3D" parent="Surfaces/BackBar" unique_id=1363190583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.74, 0, -0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("44_qyu6y")
+
+[node name="Spot15" type="Marker3D" parent="Surfaces/BackBar" unique_id=2079138737]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("45_01kkd")
+
+[node name="Spot16" type="Marker3D" parent="Surfaces/BackBar" unique_id=1063909781]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("46_lxro1")
+
+[node name="Spot17" type="Marker3D" parent="Surfaces/BackBar" unique_id=1671162626]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("47_s8x16")
+
+[node name="Spot18" type="Marker3D" parent="Surfaces/BackBar" unique_id=1431400996]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("48_40smk")
+
+[node name="Spot19" type="Marker3D" parent="Surfaces/BackBar" unique_id=716295473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("49_2io0r")
+
+[node name="Spot20" type="Marker3D" parent="Surfaces/BackBar" unique_id=1387529961]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("50_01pkh")
+
+[node name="Spot21" type="Marker3D" parent="Surfaces/BackBar" unique_id=249755792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("51_nd0cl")
+
+[node name="Spot22" type="Marker3D" parent="Surfaces/BackBar" unique_id=940445037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("52_5mlkp")
+
+[node name="Spot23" type="Marker3D" parent="Surfaces/BackBar" unique_id=2093736155]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("53_hi6xw")
+
+[node name="Spot24" type="Marker3D" parent="Surfaces/BackBar" unique_id=995953639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("54_juu7d")
+
+[node name="Spot25" type="Marker3D" parent="Surfaces/BackBar" unique_id=1631215134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("55_ixfsf")
+
+[node name="Spot26" type="Marker3D" parent="Surfaces/BackBar" unique_id=1448273032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("56_114ky")
+
+[node name="Spot27" type="Marker3D" parent="Surfaces/BackBar" unique_id=1469967277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("57_tirnt")
+
+[node name="Spot28" type="Marker3D" parent="Surfaces/BackBar" unique_id=2100171588]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.74, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("58_twsun")
+
+[node name="Spot29" type="Marker3D" parent="Surfaces/BackBar" unique_id=366349862]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("59_yladr")
+
+[node name="Spot30" type="Marker3D" parent="Surfaces/BackBar" unique_id=367503965]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("60_yak4r")
+
+[node name="Spot31" type="Marker3D" parent="Surfaces/BackBar" unique_id=369390772]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("61_kywcd")
+
+[node name="Spot32" type="Marker3D" parent="Surfaces/BackBar" unique_id=40251506]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("62_7x7ds")
+
+[node name="Spot33" type="Marker3D" parent="Surfaces/BackBar" unique_id=2028627265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.34, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("63_bieg0")
+
+[node name="Spot34" type="Marker3D" parent="Surfaces/BackBar" unique_id=1509362396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("64_7l4ou")
+
+[node name="Spot35" type="Marker3D" parent="Surfaces/BackBar" unique_id=2097029940]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("65_ugm0t")
+
+[node name="Spot36" type="Marker3D" parent="Surfaces/BackBar" unique_id=1694864062]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.02, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("66_psklr")
+
+[node name="Spot37" type="Marker3D" parent="Surfaces/BackBar" unique_id=1936146278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("67_quwmq")
+
+[node name="Spot38" type="Marker3D" parent="Surfaces/BackBar" unique_id=1662041395]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("68_xx35o")
+
+[node name="Spot39" type="Marker3D" parent="Surfaces/BackBar" unique_id=622978045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.38, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot40" type="Marker3D" parent="Surfaces/BackBar" unique_id=1217942231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot41" type="Marker3D" parent="Surfaces/BackBar" unique_id=1862645029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.62, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot42" type="Marker3D" parent="Surfaces/BackBar" unique_id=377092139]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.74, 0, 0.13)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Counter" type="Area3D" parent="Surfaces" unique_id=2000596623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.04, 0.961, -0.455)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+prompt_text = "Place on counter"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@14" type="MeshInstance3D" parent="Surfaces/Counter" unique_id=734459768]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_7rppy")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/Counter" unique_id=303098427]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_sf6f5")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/Counter" unique_id=642505758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.26, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/Counter" unique_id=1459800494]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.11, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("69_p54wm")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/Counter" unique_id=1527377939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.96, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/Counter" unique_id=1890854260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.81, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/Counter" unique_id=1347783309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.66, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("70_ev4ki")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/Counter" unique_id=1001813700]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.51, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot7" type="Marker3D" parent="Surfaces/Counter" unique_id=37798380]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.36, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot8" type="Marker3D" parent="Surfaces/Counter" unique_id=1858601823]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.21, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot9" type="Marker3D" parent="Surfaces/Counter" unique_id=135662623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.06, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot10" type="Marker3D" parent="Surfaces/Counter" unique_id=384050997]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.91, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot11" type="Marker3D" parent="Surfaces/Counter" unique_id=1628665082]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.76, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot12" type="Marker3D" parent="Surfaces/Counter" unique_id=579836934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.61, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot13" type="Marker3D" parent="Surfaces/Counter" unique_id=1766093639]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot14" type="Marker3D" parent="Surfaces/Counter" unique_id=981905297]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot15" type="Marker3D" parent="Surfaces/Counter" unique_id=172902269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.16, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot16" type="Marker3D" parent="Surfaces/Counter" unique_id=1389130019]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.01, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot17" type="Marker3D" parent="Surfaces/Counter" unique_id=2083836542]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.14, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot18" type="Marker3D" parent="Surfaces/Counter" unique_id=163629161]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot19" type="Marker3D" parent="Surfaces/Counter" unique_id=1947418210]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot20" type="Marker3D" parent="Surfaces/Counter" unique_id=1008981035]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.59, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot21" type="Marker3D" parent="Surfaces/Counter" unique_id=179754561]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.74, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot22" type="Marker3D" parent="Surfaces/Counter" unique_id=962452347]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.89, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot23" type="Marker3D" parent="Surfaces/Counter" unique_id=486003889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.94, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot24" type="Marker3D" parent="Surfaces/Counter" unique_id=1159619269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.09, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot25" type="Marker3D" parent="Surfaces/Counter" unique_id=838468095]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.24, 0, 0)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Delivery" type="Area3D" parent="Surfaces" unique_id=1725372347 groups=["delivery_surface"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.215, 0.961, 0.5)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_0lg2y")
+surface_name = "delivery area"
+prompt_text = "Place on delivery area"
+outline_on_focus = false
+
+[node name="@MeshInstance3D@15" type="MeshInstance3D" parent="Surfaces/Delivery" unique_id=1698895065]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_bdp0s")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/Delivery" unique_id=684273331]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_i6k8a")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/Delivery" unique_id=1103906374]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.55)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/Delivery" unique_id=607028115]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.42)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/Delivery" unique_id=1946232084]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.29)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/Delivery" unique_id=1775532219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.16)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/Delivery" unique_id=850647729]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.03)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/Delivery" unique_id=1317559357]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.1)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot7" type="Marker3D" parent="Surfaces/Delivery" unique_id=1240793880]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.23)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot8" type="Marker3D" parent="Surfaces/Delivery" unique_id=1161558766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.36)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot9" type="Marker3D" parent="Surfaces/Delivery" unique_id=395697617]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.49)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot10" type="Marker3D" parent="Surfaces/Delivery" unique_id=1237592340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.62)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="PedestalTable_0Top" type="Area3D" parent="Surfaces" unique_id=1495926915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0.75, -2)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+surface_name = "table 1"
+prompt_text = "Place on table 1"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/PedestalTable_0Top" unique_id=1337850556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "1"
+font_size = 64
+
+[node name="@MeshInstance3D@16" type="MeshInstance3D" parent="Surfaces/PedestalTable_0Top" unique_id=824123122]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_jeqbv")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/PedestalTable_0Top" unique_id=1864943118]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_6vv0n")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/PedestalTable_0Top" unique_id=1246265552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1979899, 0, 0.1979899)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("72_m0da5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/PedestalTable_0Top" unique_id=143859098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24948183, 0, -0.12711734)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/PedestalTable_0Top" unique_id=2021383008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04380165, 0, -0.27655274)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/PedestalTable_0Top" unique_id=369073970]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27655274, 0, -0.04380165)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/PedestalTable_0Top" unique_id=1177373318]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12711734, 0, 0.24948183)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/PedestalTable_0Top" unique_id=1712526]
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="PedestalTable_5Top" type="Area3D" parent="Surfaces" unique_id=112902403]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0.75, -4.8)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+table_number = 2
+surface_name = "table 2"
+prompt_text = "Place on table 2"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/PedestalTable_5Top" unique_id=1135457695]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "2"
+font_size = 64
+
+[node name="@MeshInstance3D@17" type="MeshInstance3D" parent="Surfaces/PedestalTable_5Top" unique_id=237604777]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_65tsl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/PedestalTable_5Top" unique_id=1226581831]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_u56ib")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/PedestalTable_5Top" unique_id=1546057150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1979899, 0, 0.1979899)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("73_fy7d3")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/PedestalTable_5Top" unique_id=180445281]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24948183, 0, -0.12711734)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/PedestalTable_5Top" unique_id=564756666]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04380165, 0, -0.27655274)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/PedestalTable_5Top" unique_id=738823158]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.27655274, 0, -0.04380165)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/PedestalTable_5Top" unique_id=1678376456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12711734, 0, 0.24948183)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/PedestalTable_5Top" unique_id=974692233]
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="PubTable_10Top" type="Area3D" parent="Surfaces" unique_id=1701289832]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 0.76, -2.2)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+table_number = 6
+surface_name = "table 6"
+prompt_text = "Place on table 6"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/PubTable_10Top" unique_id=832573260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "6"
+font_size = 64
+
+[node name="@MeshInstance3D@18" type="MeshInstance3D" parent="Surfaces/PubTable_10Top" unique_id=1671531024]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_unsd7")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/PubTable_10Top" unique_id=802032724]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_vkgsp")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/PubTable_10Top" unique_id=75414509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17853275, 0, 0.17853275)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("74_3smcv")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/PubTable_10Top" unique_id=807309954]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.17853275, 0, -0.17853275)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/PubTable_10Top" unique_id=1510767591]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17853275, 0, -0.17853275)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/PubTable_10Top" unique_id=1850857376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17853275, 0, 0.17853275)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/PubTable_10Top" unique_id=243999408]
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="PubTable_15Top" type="Area3D" parent="Surfaces" unique_id=2007668722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 0.76, -5)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+table_number = 7
+surface_name = "table 7"
+prompt_text = "Place on table 7"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/PubTable_15Top" unique_id=306473510]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "7"
+font_size = 64
+
+[node name="@MeshInstance3D@19" type="MeshInstance3D" parent="Surfaces/PubTable_15Top" unique_id=434423440]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_7ek7j")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/PubTable_15Top" unique_id=893791822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_8exra")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/PubTable_15Top" unique_id=1664852367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1785327, 0, 0.1785327)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("75_ly8ie")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/PubTable_15Top" unique_id=1825030789]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1785327, 0, -0.1785327)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/PubTable_15Top" unique_id=2131891605]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1785327, 0, -0.1785327)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/PubTable_15Top" unique_id=1091425923]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1785327, 0, 0.1785327)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/PubTable_15Top" unique_id=118439410]
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="BistroTable_20Top" type="Area3D" parent="Surfaces" unique_id=69366375]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0.75, -3.2)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+table_number = 3
+seats = 2
+surface_name = "table 3"
+prompt_text = "Place on table 3"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/BistroTable_20Top" unique_id=240445865]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "3"
+font_size = 64
+
+[node name="@MeshInstance3D@20" type="MeshInstance3D" parent="Surfaces/BistroTable_20Top" unique_id=602464436]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_7eb7r")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/BistroTable_20Top" unique_id=1521994565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_8byiq")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/BistroTable_20Top" unique_id=1556277028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12847559, 0, 0.12847559)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/BistroTable_20Top" unique_id=2005254779]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.047025334, 0, -0.17550093)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/BistroTable_20Top" unique_id=287459306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17550093, 0, 0.047025334)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/BistroTable_20Top" unique_id=985868417]
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="BistroTable_23Top" type="Area3D" parent="Surfaces" unique_id=1905731844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0.75, -3.9)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+table_number = 4
+seats = 2
+surface_name = "table 4"
+prompt_text = "Place on table 4"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/BistroTable_23Top" unique_id=516442042]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "4"
+font_size = 64
+
+[node name="@MeshInstance3D@21" type="MeshInstance3D" parent="Surfaces/BistroTable_23Top" unique_id=2010659526]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_7h0yb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/BistroTable_23Top" unique_id=673510703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_iqaoy")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/BistroTable_23Top" unique_id=1885786650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12847558, 0, 0.12847558)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/BistroTable_23Top" unique_id=53081525]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.047025323, 0, -0.1755009)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/BistroTable_23Top" unique_id=359588138]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1755009, 0, 0.047025323)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/BistroTable_23Top" unique_id=903205784]
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="BistroTable_26Top" type="Area3D" parent="Surfaces" unique_id=421898736]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0.75, -3.2)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+table_number = 5
+seats = 2
+surface_name = "table 5"
+prompt_text = "Place on table 5"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/BistroTable_26Top" unique_id=692329278]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "5"
+font_size = 64
+
+[node name="@MeshInstance3D@22" type="MeshInstance3D" parent="Surfaces/BistroTable_26Top" unique_id=389897517]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_24cbp")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/BistroTable_26Top" unique_id=1926269134]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_odbom")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/BistroTable_26Top" unique_id=1615375434]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12847559, 0, 0.12847559)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/BistroTable_26Top" unique_id=1503745577]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.047025334, 0, -0.17550093)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/BistroTable_26Top" unique_id=823974827]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17550093, 0, 0.047025334)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/BistroTable_26Top" unique_id=80846251]
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="LongTableTop" type="Area3D" parent="Surfaces" unique_id=2107966037]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 1.128, -6.505)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("71_gelhh")
+table_number = 8
+surface_name = "table 8"
+prompt_text = "Place on table 8"
+outline_on_focus = false
+
+[node name="Number" type="Label3D" parent="Surfaces/LongTableTop" unique_id=819257335]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+pixel_size = 0.0018
+billboard = 1
+modulate = Color(0.98, 0.86, 0.6, 1)
+text = "8"
+font_size = 64
+
+[node name="@MeshInstance3D@24" type="MeshInstance3D" parent="Surfaces/LongTableTop" unique_id=735542768]
+visible = false
+material_override = ExtResource("2_hf10k")
+cast_shadow = 0
+mesh = SubResource("TorusMesh_7ca7l")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Surfaces/LongTableTop" unique_id=1879169124]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
+shape = SubResource("BoxShape3D_64t3v")
+
+[node name="Spot1" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=1816695176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot2" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=812118063]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot3" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=846417149]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot4" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=37996306]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot5" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=894014976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+initial_item = ExtResource("76_4pffv")
+
+[node name="Spot6" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=899043176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot7" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=540656309]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot8" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=657968876]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot9" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=464696472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot10" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=2098429801]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, -0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot11" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=785724927]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.35, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot12" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=1777903324]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot13" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=948772519]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot14" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=2116471288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot15" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=263731137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.15, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot16" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=1182286902]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.15, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot17" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=2128496194]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.45, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot18" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=20099625]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot19" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=1258386409]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Spot20" type="Marker3D" parent="Surfaces/LongTableTop" unique_id=1871912312]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.35, 0, 0.12)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="BarStation" type="Node3D" parent="." unique_id=1612633088]
+
+[node name="EspressoMachine" parent="BarStation" unique_id=1547498464 instance=ExtResource("77_vbn2h")]
+transform = Transform3D(-0.72, 0, -6.29444e-08, 0, 0.72, 0, 6.29444e-08, 0, -0.72, -0.52000004, 0.74000007, 0.87888247)
+
+[node name="CoffeeGrinder" parent="BarStation" unique_id=1359270660 instance=ExtResource("78_8y0ii")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.23999998, 0.739907, 1.1101633)
+
+[node name="Plane_0" parent="BarStation/CoffeeGrinder/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1359270660, 1183176634) index="0" unique_id=1514823299]
+visible = false
+
+[node name="GrinderHopper" type="Area3D" parent="BarStation" unique_id=1689876459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 1.1227751, 1.0055013)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("79_4wmkf")
+highlight_target = NodePath("../CoffeeGrinder")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BarStation/GrinderHopper" unique_id=1325156283]
+shape = SubResource("BoxShape3D_afpla")
+
+[node name="EspressoMachineStation" type="Area3D" parent="BarStation" unique_id=1128384172]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.52, 1.02158, 0.80187464)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("80_p6uqh")
+group_heads = Array[NodePath]([NodePath("GroupHead1"), NodePath("GroupHead2"), NodePath("GroupHead3")])
+highlight_target = NodePath("../EspressoMachine")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BarStation/EspressoMachineStation" unique_id=1978597816]
+shape = SubResource("BoxShape3D_2ue5w")
+
+[node name="GroupHead1" type="Marker3D" parent="BarStation/EspressoMachineStation" unique_id=202076265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32038432, -0.17266017, -0.26312536)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="GroupHead2" type="Marker3D" parent="BarStation/EspressoMachineStation" unique_id=1182504529]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.17266017, -0.26312536)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="GroupHead3" type="Marker3D" parent="BarStation/EspressoMachineStation" unique_id=2111208522]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.32038432, -0.17266017, -0.26312536)
+gizmo_extents = 0.06
+script = ExtResource("3_dq2q5")
+
+[node name="Fridge" type="Area3D" parent="BarStation" unique_id=1771885003]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7, 0.46, -0.18200001)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("81_tumn7")
+highlight_target = NodePath("Front")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BarStation/Fridge" unique_id=1748552891]
+shape = SubResource("BoxShape3D_jhj4l")
+
+[node name="Front" type="MeshInstance3D" parent="BarStation/Fridge" unique_id=23153573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.019999996)
+mesh = SubResource("BoxMesh_pmp3o")
+
+[node name="Handle" type="MeshInstance3D" parent="BarStation/Fridge" unique_id=478169844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0.00500001)
+mesh = SubResource("BoxMesh_45y33")
+
+[node name="Sign" type="Label3D" parent="BarStation/Fridge" unique_id=671642148]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20000002, 0)
+pixel_size = 0.0012
+modulate = Color(0.95, 0.9, 0.8, 1)
+text = "FRIDGE"
+font_size = 40
+outline_size = 8
+
+[node name="GlassWasher" type="Area3D" parent="BarStation" unique_id=21055098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.95, 0.46, -0.18200001)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("82_mqw40")
+highlight_target = NodePath("Front")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BarStation/GlassWasher" unique_id=1544256531]
+shape = SubResource("BoxShape3D_4ko6n")
+
+[node name="Front" type="MeshInstance3D" parent="BarStation/GlassWasher" unique_id=797224443]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.019999996)
+mesh = SubResource("BoxMesh_sfkfd")
+
+[node name="Handle" type="MeshInstance3D" parent="BarStation/GlassWasher" unique_id=1337221984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0.00500001)
+mesh = SubResource("BoxMesh_040rj")
+
+[node name="Sign" type="Label3D" parent="BarStation/GlassWasher" unique_id=1089191548]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20000002, 0)
+pixel_size = 0.0012
+modulate = Color(0.95, 0.9, 0.8, 1)
+text = "GLASS WASHER"
+font_size = 40
+outline_size = 8
+
+[node name="BottleBin" type="Area3D" parent="BarStation" unique_id=446584176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3, 0.46, -0.18200001)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+script = ExtResource("83_ax4or")
+highlight_target = NodePath("Front")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="BarStation/BottleBin" unique_id=495485340]
+shape = SubResource("BoxShape3D_qyljn")
+
+[node name="Front" type="MeshInstance3D" parent="BarStation/BottleBin" unique_id=441256255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.019999996)
+mesh = SubResource("BoxMesh_76fkl")
+
+[node name="Handle" type="MeshInstance3D" parent="BarStation/BottleBin" unique_id=974119945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.28, 0.00500001)
+mesh = SubResource("BoxMesh_wnybc")
+
+[node name="Sign" type="Label3D" parent="BarStation/BottleBin" unique_id=564394159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20000002, 0)
+pixel_size = 0.0012
+modulate = Color(0.95, 0.9, 0.8, 1)
+text = "EMPTY BOTTLES"
+font_size = 40
+outline_size = 8
+
+[node name="CashRegister" parent="BarStation" unique_id=814336583 instance=ExtResource("84_ukw8u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.961, -0.455)
+
+[node name="Dining" type="Node3D" parent="." unique_id=1050747262]
+
+[node name="PedestalTable_0" parent="Dining" unique_id=370664500 instance=ExtResource("85_m41xi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, -2)
+
+[node name="Chair_1" parent="Dining" unique_id=470479453 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071068, -5.0367265, 0, -1.4367265)
+
+[node name="Chair_2" parent="Dining" unique_id=371010167 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, -5.0367265, 0, -2.5632734)
+
+[node name="Chair_3" parent="Dining" unique_id=1020264278 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, -6.1632733, 0, -2.5632734)
+
+[node name="Chair_4" parent="Dining" unique_id=1482648677 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, 0.7071068, -6.1632733, 0, -1.4367265)
+
+[node name="PedestalTable_5" parent="Dining" unique_id=763861488 instance=ExtResource("85_m41xi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 0, -4.8)
+
+[node name="Chair_6" parent="Dining" unique_id=326219700 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(0.7071065, 0, 0.70710707, 0, 1, 0, -0.70710707, 0, 0.7071065, -5.036726, 0, -4.2367268)
+
+[node name="Chair_7" parent="Dining" unique_id=282364168 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(-0.7071065, 0, 0.7071071, 0, 1, 0, -0.7071071, 0, -0.7071065, -5.036726, 0, -5.3632736)
+
+[node name="Chair_8" parent="Dining" unique_id=951811305 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(-0.7071065, 0, -0.7071071, 0, 1, 0, 0.7071071, 0, -0.7071065, -6.163274, 0, -5.3632736)
+
+[node name="Chair_9" parent="Dining" unique_id=358749189 instance=ExtResource("86_5xqtb")]
+transform = Transform3D(0.7071065, 0, -0.70710707, 0, 1, 0, 0.70710707, 0, 0.7071065, -6.163274, 0, -4.2367268)
+
+[node name="PubTable_10" parent="Dining" unique_id=968192309 instance=ExtResource("87_pi6y3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 0, -2.2)
+
+[node name="Chair_11" parent="Dining" unique_id=2080493131 instance=ExtResource("88_3hw4a")]
+transform = Transform3D(0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071068, 4.9410076, 0, -1.6589924)
+
+[node name="Chair_12" parent="Dining" unique_id=1921172535 instance=ExtResource("88_3hw4a")]
+transform = Transform3D(-0.70710695, 0, 0.7071066, 0, 1, 0, -0.7071066, 0, -0.70710695, 4.9410076, 0, -2.7410078)
+
+[node name="Chair_13" parent="Dining" unique_id=871657134 instance=ExtResource("88_3hw4a")]
+transform = Transform3D(-0.70710695, 0, -0.7071066, 0, 1, 0, 0.7071066, 0, -0.70710695, 3.8589926, 0, -2.7410078)
+
+[node name="Chair_14" parent="Dining" unique_id=1735352146 instance=ExtResource("88_3hw4a")]
+transform = Transform3D(0.7071068, 0, -0.7071067, 0, 1, 0, 0.7071067, 0, 0.7071068, 3.8589926, 0, -1.6589924)
+
+[node name="PubTable_15" parent="Dining" unique_id=918602181 instance=ExtResource("87_pi6y3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 0, -5)
+
+[node name="Chair_16" parent="Dining" unique_id=1505886695 instance=ExtResource("89_25xfr")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 4.9312687, 0, -4.4687314)
+
+[node name="Chair_17" parent="Dining" unique_id=111402014 instance=ExtResource("89_25xfr")]
+transform = Transform3D(-0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, -0.70710677, 4.9312687, 0, -5.5312686)
+
+[node name="Chair_18" parent="Dining" unique_id=815654839 instance=ExtResource("89_25xfr")]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, 3.8687315, 0, -5.5312686)
+
+[node name="Chair_19" parent="Dining" unique_id=1200959437 instance=ExtResource("89_25xfr")]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, 3.8687315, 0, -4.4687314)
+
+[node name="BistroTable_20" parent="Dining" unique_id=1690749427 instance=ExtResource("90_ggmlv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0, -3.2)
+
+[node name="Chair_21" parent="Dining" unique_id=1501446292 instance=ExtResource("91_ls1hj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3, 0, -2.5808768)
+
+[node name="Chair_22" parent="Dining" unique_id=329553666 instance=ExtResource("91_ls1hj")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -2.3, 0, -3.8191233)
+
+[node name="BistroTable_23" parent="Dining" unique_id=581348408 instance=ExtResource("90_ggmlv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -3.9)
+
+[node name="Chair_24" parent="Dining" unique_id=1878881886 instance=ExtResource("92_3fmln")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 0, -3.2875843)
+
+[node name="Chair_25" parent="Dining" unique_id=563599623 instance=ExtResource("92_3fmln")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.2, 0, -4.512416)
+
+[node name="BistroTable_26" parent="Dining" unique_id=1862427876 instance=ExtResource("90_ggmlv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0, -3.2)
+
+[node name="Chair_27" parent="Dining" unique_id=1969050891 instance=ExtResource("93_jpenv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3, 0, -2.620699)
+
+[node name="Chair_28" parent="Dining" unique_id=267841240 instance=ExtResource("93_jpenv")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 2.3, 0, -3.7793012)
+
+[node name="LongTable" parent="Dining" unique_id=1662554590 instance=ExtResource("94_1wtti")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, -3.7369232, 7.7803445, -16.009012)
+
+[node name="LongTableCollision" type="StaticBody3D" parent="Dining" unique_id=1484260686]
+
+[node name="@CollisionShape3D@23" type="CollisionShape3D" parent="Dining/LongTableCollision" unique_id=1707275826]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.50000024, 0.55, -6.600001)
+shape = SubResource("BoxShape3D_hpyaw")
+
+[node name="DiningLights" type="Node3D" parent="." unique_id=1554058722]
+
+[node name="West" type="OmniLight3D" parent="DiningLights" unique_id=1749294960]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6, 2.6, -3.4)
+light_color = Color(1, 0.74, 0.48, 1)
+light_energy = 1.1
+omni_range = 4.2
+
+[node name="Centre" type="OmniLight3D" parent="DiningLights" unique_id=957438147]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, -3.6)
+light_color = Color(1, 0.74, 0.48, 1)
+light_energy = 1.1
+omni_range = 4.2
+
+[node name="East" type="OmniLight3D" parent="DiningLights" unique_id=604730650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.4, 2.6, -3.6)
+light_color = Color(1, 0.74, 0.48, 1)
+light_energy = 1.1
+omni_range = 4.2
+
+[node name="LongTable" type="OmniLight3D" parent="DiningLights" unique_id=1996007249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 2.6, -6.1)
+light_color = Color(1, 0.74, 0.48, 1)
+light_energy = 1.1
+shadow_enabled = true
+omni_range = 4.2
+
+[editable path="BarStation/EspressoMachine"]
+[editable path="BarStation/CoffeeGrinder"]
+[editable path="Dining/LongTable"]

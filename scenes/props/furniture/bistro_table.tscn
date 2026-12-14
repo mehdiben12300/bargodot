@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/furniture/items/bistro_table.res" id="1_tjup5"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_v3bse"]
+height = 0.73
+radius = 0.3303489
+
+[node name="BistroTable" type="StaticBody3D" unique_id=1690749427]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1624266734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.365, 0)
+shape = SubResource("CylinderShape3D_v3bse")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=785772422]
+mesh = ExtResource("1_tjup5")

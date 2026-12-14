@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_pqquv"]
+[ext_resource type="Resource" path="res://resources/items/tumbler_02.tres" id="2_chjcx"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/tumbler_02.res" id="3_etvh7"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2scl6"]
+height = 0.12169075
+radius = 0.040570475
+
+[node name="Tumbler02" type="Area3D" unique_id=1231556062]
+script = ExtResource("1_pqquv")
+item_name = "Tumbler"
+data = ExtResource("2_chjcx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=832066251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.060845375, 0)
+shape = SubResource("CylinderShape3D_2scl6")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2100916914]
+mesh = ExtResource("3_etvh7")

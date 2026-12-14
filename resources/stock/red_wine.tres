@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/bottle_02.tres" id="1_hiniq"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_ihij3"]
+
+[resource]
+script = ExtResource("2_ihij3")
+id = &"red_wine"
+display_name = "Red wine"
+category = 1
+unit_name = "bottle 75 cl"
+serving_name = "15 cl glass"
+servings_per_unit = 5
+unit_cost = 9.0
+item = ExtResource("1_hiniq")
+serving_ml = 150
+liquid_color = Color(0.42, 0.03, 0.08, 0.92)

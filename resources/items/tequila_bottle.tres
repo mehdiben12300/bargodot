@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/tequila_bottle.png" id="1_ellad"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_gxgty"]
+
+[resource]
+script = ExtResource("2_gxgty")
+name = "Tequila"
+icon = ExtResource("1_ellad")
+description = "70 cl bottle. Stock item: the register counts it and pours from it."
+max_stack = 4
+scene_path = "res://scenes/items/bottles/tequila_bottle.tscn"
+stock_id = &"tequila"

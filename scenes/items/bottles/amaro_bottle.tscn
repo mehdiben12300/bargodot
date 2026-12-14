@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_vm1ko"]
+[ext_resource type="Resource" path="res://resources/items/amaro_bottle.tres" id="2_aqr6h"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/amaro_bottle.res" id="3_2rwtw"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2j32k"]
+height = 0.28730366
+radius = 0.037801407
+
+[node name="AmaroBottle" type="Area3D" unique_id=263560892]
+script = ExtResource("1_vm1ko")
+item_name = "Amaro"
+data = ExtResource("2_aqr6h")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2003686462]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14365183, 0)
+shape = SubResource("CylinderShape3D_2j32k")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1409230443]
+mesh = ExtResource("3_2rwtw")

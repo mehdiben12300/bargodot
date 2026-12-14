@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_04hmp"]
+[ext_resource type="Resource" path="res://resources/items/herbal_bitter_bottle.tres" id="2_olf7n"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/herbal_bitter_bottle.res" id="3_wstq5"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_1luv2"]
+height = 0.24159458
+radius = 0.043032244
+
+[node name="HerbalBitterBottle" type="Area3D" unique_id=1817096209]
+script = ExtResource("1_04hmp")
+item_name = "Herbal bitter"
+data = ExtResource("2_olf7n")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=873625699]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12079729, 0)
+shape = SubResource("CylinderShape3D_1luv2")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1864942173]
+mesh = ExtResource("3_wstq5")

@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_br8ei"]
+[ext_resource type="Resource" path="res://resources/items/carafe_05.tres" id="2_usue2"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/carafe_05.res" id="3_rcjie"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_bff3g"]
+height = 0.30289152
+radius = 0.06323717
+
+[node name="Carafe05" type="Area3D" unique_id=615556199]
+script = ExtResource("1_br8ei")
+item_name = "Carafe"
+data = ExtResource("2_usue2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2003808111]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15144576, 0)
+shape = SubResource("CylinderShape3D_bff3g")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=491201604]
+mesh = ExtResource("3_rcjie")

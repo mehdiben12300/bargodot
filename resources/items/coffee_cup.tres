@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/coffee_cup.png" id="1_6b3up"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_2cnoi"]
+
+[resource]
+script = ExtResource("2_2cnoi")
+name = "Coffee cup"
+icon = ExtResource("1_6b3up")
+description = "Porcelain cup and saucer."
+scene_path = "res://scenes/items/coffee/coffee_cup.tscn"
+container = &"cup"
+capacity_ml = 300

@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "Beer Pale"
-transparency = 1
-albedo_color = Color(0.95, 0.7, 0.25, 0.8)
-roughness = 0.05

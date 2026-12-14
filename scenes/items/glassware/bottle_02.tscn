@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_ullgo"]
+[ext_resource type="Resource" path="res://resources/items/bottle_02.tres" id="2_8fnbb"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/bottle_02.res" id="3_62sr3"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_sybu8"]
+height = 0.28360987
+radius = 0.05239337
+
+[node name="Bottle02" type="Area3D" unique_id=789308462]
+script = ExtResource("1_ullgo")
+item_name = "Red wine"
+data = ExtResource("2_8fnbb")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=20401993]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14180493, 0)
+shape = SubResource("CylinderShape3D_sybu8")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=15588154]
+mesh = ExtResource("3_62sr3")

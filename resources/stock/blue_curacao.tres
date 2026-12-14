@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/blue_curacao_bottle.tres" id="1_jxwym"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_ten8c"]
+
+[resource]
+script = ExtResource("2_ten8c")
+id = &"blue_curacao"
+display_name = "Blue curaçao"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "2 cl"
+servings_per_unit = 35
+unit_cost = 12.0
+item = ExtResource("1_jxwym")
+serving_ml = 20
+liquid_color = Color(0.1, 0.45, 0.95, 0.85)

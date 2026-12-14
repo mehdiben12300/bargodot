@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/service/bill.gd" id="1_lmxqs"]
+[ext_resource type="Resource" path="res://resources/items/bill.tres" id="2_mx7so"]
+[ext_resource type="ArrayMesh" path="res://assets/models/service/items/bill.res" id="3_uphcr"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_544io"]
+height = 0.014
+radius = 0.095
+
+[node name="Bill" type="Area3D" unique_id=1264894426]
+script = ExtResource("1_lmxqs")
+item_name = "Bill"
+data = ExtResource("2_mx7so")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2093353076]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.007, 0)
+shape = SubResource("CylinderShape3D_544io")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=160454958]
+mesh = ExtResource("3_uphcr")

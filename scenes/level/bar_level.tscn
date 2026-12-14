@@ -1,24 +1,10 @@
-[gd_scene load_steps=10 format=3]
+[gd_scene format=3]
 
 [ext_resource type="Script" path="res://scripts/level/bar_level.gd" id="1_level"]
-[ext_resource type="PackedScene" path="res://assets/map/FBX/FBX.fbx" id="2_map"]
+[ext_resource type="PackedScene" path="res://assets/map/bar_map.glb" id="2_map"]
 [ext_resource type="PackedScene" path="res://scenes/level/bar_collisions.tscn" id="3_coll"]
 [ext_resource type="Environment" path="res://resources/bar_environment.tres" id="4_env"]
-[ext_resource type="Script" path="res://scripts/props/coffee_machine.gd" id="5_coffee"]
-[ext_resource type="Script" path="res://scripts/placement/placement_surface.gd" id="6_surface"]
-[ext_resource type="Script" path="res://scripts/placement/placement_spot.gd" id="7_spot"]
-[ext_resource type="PackedScene" path="res://scenes/items/glass.tscn" id="8_glass"]
-[ext_resource type="PackedScene" path="res://scenes/items/cup.tscn" id="9_cup"]
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_coffee"]
-size = Vector3(0.75, 0.5, 0.6)
-
-[sub_resource type="BoxShape3D" id="BoxShape3D_counter"]
-size = Vector3(4.8, 0.05, 0.47)
-
-[sub_resource type="CylinderShape3D" id="CylinderShape3D_table"]
-height = 0.05
-radius = 0.62
+[ext_resource type="PackedScene" path="res://scenes/level/furnishing.tscn" id="6_furnishing"]
 
 [node name="BarLevel" type="Node3D"]
 script = ExtResource("1_level")
@@ -27,158 +13,10 @@ script = ExtResource("1_level")
 
 [node name="BarCollisions" parent="." instance=ExtResource("3_coll")]
 
+[node name="Furnishing" parent="." instance=ExtResource("6_furnishing")]
+
 [node name="WorldEnvironment" type="WorldEnvironment" parent="."]
 environment = ExtResource("4_env")
-
-[node name="Interactables" type="Node3D" parent="."]
-
-[node name="CoffeeMachine" type="Area3D" parent="Interactables"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.535, 0.98, 1.0)
-script = ExtResource("5_coffee")
-prompt_text = "Make espresso"
-highlight_target = NodePath("../../Map/Bar/Subdivision_Surface_6")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactables/CoffeeMachine"]
-shape = SubResource("BoxShape3D_coffee")
-
-[node name="PlacementSurfaces" type="Node3D" parent="."]
-
-[node name="Counter" type="Area3D" parent="PlacementSurfaces"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.04, 0.961, -0.455)
-script = ExtResource("6_surface")
-surface_name = "counter"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlacementSurfaces/Counter"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
-shape = SubResource("BoxShape3D_counter")
-
-[node name="Spot1" type="Marker3D" parent="PlacementSurfaces/Counter"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.66, 0, 0)
-script = ExtResource("7_spot")
-initial_item = ExtResource("8_glass")
-
-[node name="Spot2" type="Marker3D" parent="PlacementSurfaces/Counter"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.26, 0, 0)
-script = ExtResource("7_spot")
-initial_item = ExtResource("8_glass")
-
-[node name="Spot3" type="Marker3D" parent="PlacementSurfaces/Counter"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.86, 0, 0)
-script = ExtResource("7_spot")
-
-[node name="Spot4" type="Marker3D" parent="PlacementSurfaces/Counter"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.46, 0, 0)
-script = ExtResource("7_spot")
-initial_item = ExtResource("8_glass")
-
-[node name="Spot5" type="Marker3D" parent="PlacementSurfaces/Counter"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.06, 0, 0)
-script = ExtResource("7_spot")
-initial_item = ExtResource("9_cup")
-
-[node name="Spot6" type="Marker3D" parent="PlacementSurfaces/Counter"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.29, 0, 0)
-script = ExtResource("7_spot")
-
-[node name="Table01" type="Area3D" parent="PlacementSurfaces"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.749, 0.724, -1.107)
-script = ExtResource("6_surface")
-surface_name = "table"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlacementSurfaces/Table01"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
-shape = SubResource("CylinderShape3D_table")
-
-[node name="Spot1" type="Marker3D" parent="PlacementSurfaces/Table01"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot2" type="Marker3D" parent="PlacementSurfaces/Table01"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot3" type="Marker3D" parent="PlacementSurfaces/Table01"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, -0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot4" type="Marker3D" parent="PlacementSurfaces/Table01"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, -0.31)
-script = ExtResource("7_spot")
-
-[node name="Table02" type="Area3D" parent="PlacementSurfaces"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.171, 0.724, -4.011)
-script = ExtResource("6_surface")
-surface_name = "table"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlacementSurfaces/Table02"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
-shape = SubResource("CylinderShape3D_table")
-
-[node name="Spot1" type="Marker3D" parent="PlacementSurfaces/Table02"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot2" type="Marker3D" parent="PlacementSurfaces/Table02"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot3" type="Marker3D" parent="PlacementSurfaces/Table02"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, -0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot4" type="Marker3D" parent="PlacementSurfaces/Table02"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, -0.31)
-script = ExtResource("7_spot")
-
-[node name="Table03" type="Area3D" parent="PlacementSurfaces"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.366, 0.724, -1.890)
-script = ExtResource("6_surface")
-surface_name = "table"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlacementSurfaces/Table03"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
-shape = SubResource("CylinderShape3D_table")
-
-[node name="Spot1" type="Marker3D" parent="PlacementSurfaces/Table03"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot2" type="Marker3D" parent="PlacementSurfaces/Table03"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot3" type="Marker3D" parent="PlacementSurfaces/Table03"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, -0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot4" type="Marker3D" parent="PlacementSurfaces/Table03"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, -0.31)
-script = ExtResource("7_spot")
-
-[node name="Table04" type="Area3D" parent="PlacementSurfaces"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.182, 0.724, -5.649)
-script = ExtResource("6_surface")
-surface_name = "table"
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlacementSurfaces/Table04"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.005, 0)
-shape = SubResource("CylinderShape3D_table")
-
-[node name="Spot1" type="Marker3D" parent="PlacementSurfaces/Table04"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot2" type="Marker3D" parent="PlacementSurfaces/Table04"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, 0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot3" type="Marker3D" parent="PlacementSurfaces/Table04"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.31, 0, -0.31)
-script = ExtResource("7_spot")
-
-[node name="Spot4" type="Marker3D" parent="PlacementSurfaces/Table04"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.31, 0, -0.31)
-script = ExtResource("7_spot")
 
 [node name="ReflectionProbe" type="ReflectionProbe" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.55, 2.0, -3.0)
@@ -269,29 +107,6 @@ light_energy = 1.2
 shadow_enabled = true
 omni_range = 3.8
 
-[node name="FloorLamps" type="Node3D" parent="Lights"]
-
-[node name="FloorLamp00" type="OmniLight3D" parent="Lights/FloorLamps"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3, 1.25, -0.52)
-light_color = Color(1, 0.68, 0.4, 1)
-light_energy = 1.4
-shadow_enabled = true
-omni_range = 5.0
-
-[node name="FloorLamp01" type="OmniLight3D" parent="Lights/FloorLamps"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3, 1.25, -3.62)
-light_color = Color(1, 0.68, 0.4, 1)
-light_energy = 1.4
-shadow_enabled = true
-omni_range = 5.0
-
-[node name="FloorLamp02" type="OmniLight3D" parent="Lights/FloorLamps"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.6, 1.25, -0.32)
-light_color = Color(1, 0.68, 0.4, 1)
-light_energy = 1.4
-shadow_enabled = true
-omni_range = 5.0
-
 [node name="RoomFill" type="Node3D" parent="Lights"]
 
 [node name="FillWest" type="OmniLight3D" parent="Lights/RoomFill"]
@@ -317,3 +132,4 @@ light_energy = 0.6
 light_specular = 0.2
 omni_range = 7.5
 omni_attenuation = 0.6
+

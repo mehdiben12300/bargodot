@@ -1,11 +1,19 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene format=3 uid="uid://cufh28h8rf088"]
 
 [ext_resource type="PackedScene" path="res://scenes/level/bar_level.tscn" id="1_level"]
 [ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/level/coffee_service_setup.gd" id="3_setup"]
+[ext_resource type="Script" path="res://scripts/level/bar_lighting.gd" id="4_light"]
 
-[node name="Main" type="Node3D"]
+[node name="Main" type="Node3D" unique_id=2075050758]
 
-[node name="BarLevel" parent="." instance=ExtResource("1_level")]
+[node name="BarLevel" parent="." unique_id=1601562698 instance=ExtResource("1_level")]
 
-[node name="Player" parent="." instance=ExtResource("2_player")]
+[node name="Player" parent="." unique_id=1180005551 instance=ExtResource("2_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.05, 0.3)
+
+[node name="CoffeeServiceSetup" type="Node3D" parent="."]
+script = ExtResource("3_setup")
+
+[node name="BarLighting" type="Node3D" parent="."]
+script = ExtResource("4_light")

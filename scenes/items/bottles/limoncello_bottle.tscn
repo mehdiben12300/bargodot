@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_dapoy"]
+[ext_resource type="Resource" path="res://resources/items/limoncello_bottle.tres" id="2_p80vi"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/limoncello_bottle.res" id="3_gn5im"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_25ek5"]
+height = 0.36009556
+radius = 0.028366318
+
+[node name="LimoncelloBottle" type="Area3D" unique_id=38961539]
+script = ExtResource("1_dapoy")
+item_name = "Limoncello cream"
+data = ExtResource("2_p80vi")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1985826041]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18004778, 0)
+shape = SubResource("CylinderShape3D_25ek5")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2056827999]
+mesh = ExtResource("3_gn5im")

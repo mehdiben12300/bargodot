@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_wecdu"]
+
+[resource]
+script = ExtResource("1_wecdu")
+display_name = "Herbal liqueur shot"
+category = 2
+recipe = Dictionary[StringName, int]({
+&"herbal_liqueur": 1
+})
+glasses = PackedStringArray("shot_glass", "tumbler")
+drink_minutes = 0.5

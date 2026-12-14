@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="ArrayMesh" path="res://assets/models/furniture/items/dining_chair_20.res" id="1_bpr1n"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_84635"]
+size = Vector3(0.4966178, 0.7410312, 0.5218998)
+
+[node name="DiningChair20" type="StaticBody3D" unique_id=605015007]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=976688476]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.3705156, 0)
+shape = SubResource("BoxShape3D_84635")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1143981425]
+mesh = ExtResource("1_bpr1n")

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="ItemData" format=3]
+
+[ext_resource type="Texture2D" path="res://resources/items/icons/carafe_04.png" id="1_bmbqe"]
+[ext_resource type="Script" path="res://scripts/inventory/item_data.gd" id="2_2hqn8"]
+
+[resource]
+script = ExtResource("2_2hqn8")
+name = "Carafe"
+icon = ExtResource("1_bmbqe")
+scene_path = "res://scenes/items/glassware/carafe_04.tscn"
+container = &"carafe"
+capacity_ml = 1000

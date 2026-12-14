@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_tv55j"]
+
+[resource]
+script = ExtResource("1_tv55j")
+display_name = "Irish cream on ice"
+category = 2
+price = 6.5
+recipe = Dictionary[StringName, int]({
+&"irish_cream": 1
+})
+glasses = PackedStringArray("tumbler", "brandy_glass")
+drink_minutes = 1.2

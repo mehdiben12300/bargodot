@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_6krmf"]
+[ext_resource type="Resource" path="res://resources/items/tennessee_whiskey_bottle.tres" id="2_oa5gk"]
+[ext_resource type="ArrayMesh" path="res://assets/models/bottles/items/tennessee_whiskey_bottle.res" id="3_e1dxu"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ucvhs"]
+height = 0.28094062
+radius = 0.04396555
+
+[node name="TennesseeWhiskeyBottle" type="Area3D" unique_id=1686096302]
+script = ExtResource("1_6krmf")
+item_name = "Tennessee whiskey"
+data = ExtResource("2_oa5gk")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=451725552]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14047031, 0)
+shape = SubResource("CylinderShape3D_ucvhs")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=2096663958]
+mesh = ExtResource("3_e1dxu")

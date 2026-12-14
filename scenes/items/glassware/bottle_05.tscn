@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_udls4"]
+[ext_resource type="Resource" path="res://resources/items/bottle_05.tres" id="2_1w8ei"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/bottle_05.res" id="3_t2bs7"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_y55t3"]
+height = 0.30766734
+radius = 0.06323716
+
+[node name="Bottle05" type="Area3D" unique_id=1755080288]
+script = ExtResource("1_udls4")
+item_name = "Sparkling wine"
+data = ExtResource("2_1w8ei")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1339107455]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15383367, 0)
+shape = SubResource("CylinderShape3D_y55t3")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1007803146]
+mesh = ExtResource("3_t2bs7")

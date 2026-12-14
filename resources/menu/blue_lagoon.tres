@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_rqekk"]
+
+[resource]
+script = ExtResource("1_rqekk")
+display_name = "Blue lagoon"
+category = 3
+price = 9.0
+recipe = Dictionary[StringName, int]({
+&"blue_curacao": 1,
+&"tonic": 1,
+&"vodka": 1
+})
+glasses = PackedStringArray("highball_glass", "cocktail_glass", "wine_glass")
+drink_minutes = 1.8

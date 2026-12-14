@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/small_item.gd" id="1_script"]
+[ext_resource type="Resource" path="res://resources/items/order_pad.tres" id="2_data"]
+
+[node name="Orderpad" type="Area3D"]
+script = ExtResource("1_script")
+kind = 0
+item_name = "Order pad"
+data = ExtResource("2_data")

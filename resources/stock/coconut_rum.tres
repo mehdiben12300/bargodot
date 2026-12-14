@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/coconut_rum_bottle.tres" id="1_bec26"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_d5dyo"]
+
+[resource]
+script = ExtResource("2_d5dyo")
+id = &"coconut_rum"
+display_name = "Coconut rum"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 14.0
+item = ExtResource("1_bec26")
+liquid_color = Color(0.95, 0.97, 1, 0.2)

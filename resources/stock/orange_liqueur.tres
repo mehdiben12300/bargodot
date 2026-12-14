@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/orange_liqueur_bottle.tres" id="1_746dx"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_bd7nn"]
+
+[resource]
+script = ExtResource("2_bd7nn")
+id = &"orange_liqueur"
+display_name = "Orange liqueur"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "2 cl"
+servings_per_unit = 35
+unit_cost = 22.0
+item = ExtResource("1_746dx")
+serving_ml = 20
+liquid_color = Color(0.98, 0.95, 0.85, 0.3)

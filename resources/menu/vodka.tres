@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_th8wn"]
+
+[resource]
+script = ExtResource("1_th8wn")
+display_name = "Vodka"
+category = 2
+price = 5.5
+recipe = Dictionary[StringName, int]({
+&"vodka": 1
+})
+glasses = PackedStringArray("shot_glass", "tumbler")
+drink_minutes = 0.8

@@ -1,7 +1,0 @@
-[gd_resource type="StandardMaterial3D" format=3]
-
-[resource]
-resource_name = "Bodum m4"
-albedo_color = Color(0.86, 0.86, 0.88, 1)
-metallic = 1.0
-roughness = 0.12

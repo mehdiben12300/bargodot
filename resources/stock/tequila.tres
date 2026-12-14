@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/tequila_bottle.tres" id="1_3its4"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_edjnt"]
+
+[resource]
+script = ExtResource("2_edjnt")
+id = &"tequila"
+display_name = "Tequila"
+category = 2
+unit_name = "bottle 70 cl"
+serving_name = "4 cl"
+unit_cost = 18.0
+item = ExtResource("1_3its4")
+liquid_color = Color(0.95, 0.97, 1, 0.2)

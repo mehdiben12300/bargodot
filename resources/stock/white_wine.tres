@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="StockItem" format=3]
+
+[ext_resource type="Resource" path="res://resources/items/bottle_04.tres" id="1_tuxog"]
+[ext_resource type="Script" path="res://scripts/economy/stock_item.gd" id="2_o1pfv"]
+
+[resource]
+script = ExtResource("2_o1pfv")
+id = &"white_wine"
+display_name = "White wine"
+category = 1
+unit_name = "bottle 75 cl"
+serving_name = "15 cl glass"
+servings_per_unit = 5
+unit_cost = 8.5
+item = ExtResource("1_tuxog")
+serving_ml = 150
+liquid_color = Color(0.95, 0.9, 0.55, 0.45)

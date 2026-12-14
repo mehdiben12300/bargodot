@@ -1,9 +1,20 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene format=3]
 
 [ext_resource type="Script" path="res://scripts/player/player.gd" id="1_player"]
 [ext_resource type="Script" path="res://scripts/interaction/interactor.gd" id="2_interactor"]
 [ext_resource type="PackedScene" path="res://ui/hud.tscn" id="3_hud"]
 [ext_resource type="Script" path="res://scripts/player/hands.gd" id="4_hands"]
+[ext_resource type="Script" path="res://scripts/inventory/inventory.gd" id="5_bag"]
+[ext_resource type="Script" path="res://ui/inventory/bag_ui.gd" id="6_bagui"]
+[ext_resource type="Script" path="res://ui/register/register_ui.gd" id="7_pos"]
+[ext_resource type="Script" path="res://ui/choice_menu.gd" id="8_choice"]
+[ext_resource type="Script" path="res://scripts/economy/wallet.gd" id="9_wallet"]
+[ext_resource type="Script" path="res://ui/order_pad_ui.gd" id="10_pad"]
+[ext_resource type="Script" path="res://ui/payment/payment_ui.gd" id="11_pay"]
+[ext_resource type="Script" path="res://ui/recipe_book_ui.gd" id="12_book"]
+[ext_resource type="Script" path="res://ui/payment/card_terminal_ui.gd" id="13_card"]
+[ext_resource type="Script" path="res://ui/pause_menu.gd" id="14_pause"]
+[ext_resource type="Script" path="res://ui/day_summary_ui.gd" id="15_day"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
 radius = 0.25
@@ -32,8 +43,9 @@ collision_mask = 3
 script = ExtResource("2_interactor")
 player = NodePath("../../..")
 
-[node name="Hands" type="Node3D" parent="Head/Camera3D"]
+[node name="Hands" type="Node3D" parent="Head/Camera3D" node_paths=PackedStringArray("bag")]
 script = ExtResource("4_hands")
+bag = NodePath("../../../Bag")
 
 [node name="Right" type="Marker3D" parent="Head/Camera3D/Hands"]
 transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, 0.2, -0.26, -0.42)
@@ -44,3 +56,38 @@ transform = Transform3D(0.9659258, 0, -0.25881904, 0, 1, 0, 0.25881904, 0, 0.965
 [node name="HUD" parent="." node_paths=PackedStringArray("interactor", "hands") instance=ExtResource("3_hud")]
 interactor = NodePath("../Head/Camera3D/Interactor")
 hands = NodePath("../Head/Camera3D/Hands")
+
+[node name="Bag" type="Node" parent="."]
+script = ExtResource("5_bag")
+
+[node name="BagUI" type="CanvasLayer" parent="." node_paths=PackedStringArray("inventory", "hands")]
+script = ExtResource("6_bagui")
+inventory = NodePath("../Bag")
+hands = NodePath("../Head/Camera3D/Hands")
+
+[node name="RegisterUI" type="CanvasLayer" parent="."]
+script = ExtResource("7_pos")
+
+[node name="ChoiceMenu" type="CanvasLayer" parent="."]
+script = ExtResource("8_choice")
+
+[node name="Wallet" type="Node" parent="."]
+script = ExtResource("9_wallet")
+
+[node name="OrderPadUI" type="CanvasLayer" parent="."]
+script = ExtResource("10_pad")
+
+[node name="PaymentUI" type="CanvasLayer" parent="."]
+script = ExtResource("11_pay")
+
+[node name="RecipeBookUI" type="CanvasLayer" parent="."]
+script = ExtResource("12_book")
+
+[node name="CardTerminalUI" type="CanvasLayer" parent="."]
+script = ExtResource("13_card")
+
+[node name="PauseMenu" type="CanvasLayer" parent="."]
+script = ExtResource("14_pause")
+
+[node name="DaySummaryUI" type="CanvasLayer" parent="."]
+script = ExtResource("15_day")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="MenuItem" format=3]
+
+[ext_resource type="Script" path="res://scripts/economy/menu_item.gd" id="1_jemel"]
+
+[resource]
+script = ExtResource("1_jemel")
+display_name = "Sidecar"
+category = 3
+price = 11.0
+recipe = Dictionary[StringName, int]({
+&"cognac": 1,
+&"orange_liqueur": 1,
+&"syrup": 1
+})
+glasses = PackedStringArray("cocktail_glass")
+drink_minutes = 1.6

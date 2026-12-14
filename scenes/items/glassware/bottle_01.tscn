@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/items/holdable_item.gd" id="1_4q7dr"]
+[ext_resource type="Resource" path="res://resources/items/bottle_01.tres" id="2_x7ont"]
+[ext_resource type="ArrayMesh" path="res://assets/models/glassware/items/bottle_01.res" id="3_mqiwj"]
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_rux65"]
+height = 0.25054651
+radius = 0.05648064
+
+[node name="Bottle01" type="Area3D" unique_id=725273397]
+script = ExtResource("1_4q7dr")
+item_name = "Sugar syrup"
+data = ExtResource("2_x7ont")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=190197945]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12527326, 0)
+shape = SubResource("CylinderShape3D_rux65")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1084299372]
+mesh = ExtResource("3_mqiwj")
